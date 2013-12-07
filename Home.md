@@ -1,1 +1,2 @@
-Welcome to the coinium wiki!
+* [FAQ](/raistlinthewiz/coinium/wiki/Developers)
+* [Developers](/raistlinthewiz/coinium/wiki/Developers)
