@@ -1,2 +1,2 @@
-* [FAQ](/raistlinthewiz/coinium/wiki/FAQ)
-* [Developers](/raistlinthewiz/coinium/wiki/Developers)
+* [FAQ](/CoiniumServ/coinium/wiki/FAQ)
+* [Developers](/CoiniumServ/coinium/wiki/Developers)
