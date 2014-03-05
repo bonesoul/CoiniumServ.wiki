@@ -6,7 +6,7 @@ You'll need a C# compiler. Use either [Microsoft Visual Studio](http://www.micro
 
 **I want to help the project - where should I start?**
 
-First off, read [this](/CoiniumServ/coinium/wiki/Developers), our [source code](/CoiniumServ/coinium/tree/develop/src) and [docs]/CoiniumServ/coinium/tree/develop/docs).
+First off, read [this](/CoiniumServ/coinium/wiki/Developers), our [source code](/CoiniumServ/coinium/tree/develop/src) and [docs](/CoiniumServ/coinium/tree/develop/docs).
 
 We will probably only consider adding collaborators to the repository if you exhibit reasonable knowledge and help out in a big way. You can send us *any* pull-requests if you're not a collaborator.
 
