@@ -2,11 +2,11 @@
 
 **So, how do I compile this badboy?**
 
-You'll need a C# compiler. Use either [Microsoft Visual Studio 2010](http://www.microsoft.com/visualstudio/en-us/products) or [MonoDevelop](http://monodevelop.com/Download). If you can't figure it out with that, we're not likely to help unless it's an error in the build files.
+You'll need a C# compiler. Use either [Microsoft Visual Studio](http://www.microsoft.com/visualstudio/en-us/products) or [MonoDevelop](http://monodevelop.com/Download). If you can't figure it out with that, we're not likely to help unless it's an error in the build files.
 
 **I want to help the project - where should I start?**
 
-First off, read [this](/raistlinthewiz/coinium/wiki/Developers), our [source code](/raistlinthewiz/coinium/wiki/tree/master/source) and [docs](/raistlinthewiz/coinium/wiki/tree/master/source/docs).
+First off, read [this](/CoiniumServ/coinium/wiki/Developers), our [source code](/CoiniumServ/coinium/tree/develop/src) and [docs]/CoiniumServ/coinium/tree/develop/docs).
 
 We will probably only consider adding collaborators to the repository if you exhibit reasonable knowledge and help out in a big way. You can send us *any* pull-requests if you're not a collaborator.
 
@@ -16,11 +16,11 @@ Try to start something on your own by hacking around or talk to the people on IR
 
 **Okay, what needs to be done next?**
 
-At the time we don't have any specific to-do lists - we're just hacking around to get in-game. Best to just start on the [Issues page](/raistlinthewiz/coinium/issues) and try to fix stuff.
+At the time we don't have any specific to-do lists - we're just hacking around to get in-game. Best to just start on the [Issues page](/CoiniumServ/coinium/issues) and try to fix stuff.
 
 **I've found a bug / some feature is not working**
 
-Please report it on the [Issues page](/raistlinthewiz/coinium/issues).
+Please report it on the [Issues page](/CoiniumServ/coinium/issues).
 
 **I've fixed a bug / got a new feature**
 
@@ -35,5 +35,5 @@ Check [help.github.com](http://help.github.com). Also, Google and (primarily) [S
 If you previously setup a remote upstream, just do:
 
 ```
-git remote set-url upstream git://github.com/raistlinthewiz/coinium.git
+git remote set-url upstream git://github.com/CoiniumServ/coinium.git
 ```
