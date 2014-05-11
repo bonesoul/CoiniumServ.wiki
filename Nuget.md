@@ -1,0 +1,1 @@
+For linux & monodevelop: https://github.com/mrward/monodevelop-nuget-addin
