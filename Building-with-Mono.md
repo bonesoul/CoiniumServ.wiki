@@ -17,3 +17,6 @@
 ### “Could not load type ‘NuGet.Commands.ProjectFactory’ from assembly ‘NuGet, Version=2.0.30619.9000, Culture=neutral, PublicKeyToken=null’.”
 * http://monomvc.wordpress.com/2012/03/06/nuget-on-mono/#comment-43
 * https://nuget.codeplex.com/workitem/1271
+
+### Travis and mono
+* http://stackoverflow.com/questions/16751772/how-do-i-use-travis-ci-with-c-sharp-or-f
