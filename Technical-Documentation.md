@@ -57,6 +57,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [NBitcoin](https://github.com/NicolasDorier/NBitcoin) [\[Guide\]](http://www.codeproject.com/Articles/768412/NBitcoin-The-most-complete-Bitcoin-port-Part-Crypt)
 * [Fcoin](https://github.com/jkoberg/FCoin)
 * [BitcoinCS](https://bitcoincs.codeplex.com/)
+* [bitcoindotnet](http://bitcoindotnet.codeplex.com/)
 
 ## Libraries & Wrappers
 * [Bitcoin-Tool](https://github.com/mb300sd/Bitcoin-Tool)
