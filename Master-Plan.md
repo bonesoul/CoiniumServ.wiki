@@ -8,3 +8,4 @@ So you'll be most likely asking the reasoning behind yet another pool-server whe
 
 Though for us today Bitcoin is just like the Internet in 1996, so we expect a huge evolution if in upcoming years. Said so, Bitcoins and alternative crypto currencies deserves a better pool-software that has a proper development model and plan.
 
+[![Internet vs Bitcoin](http://img.youtube.com/vi/s0luLPVHkO4/hqdefault.jpg)](http://www.youtube.com/watch?v=s0luLPVHkO4)
