@@ -38,8 +38,18 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [BitSharp](https://github.com/pmlyon/BitSharp)
 * [NBitcoin](https://github.com/NicolasDorier/NBitcoin)
 * [Fcoin](https://github.com/jkoberg/FCoin)
+* [BitcoinCS](https://bitcoincs.codeplex.com/)
 
-## Libraries
+## Libraries & Wrappers
 * [Bitcoin-Tool](https://github.com/mb300sd/Bitcoin-Tool)
 * [BitcoinRpcSharp](https://github.com/BitKoot/BitcoinRpcSharp)
 * [BitcoinLib](https://github.com/GeorgeKimionis/BitcoinLib)
+* [Bitcoin.net](https://github.com/mb300sd/Bitcoin.NET)
+* [WalletClient](https://github.com/chriswill/WalletClient)
+* [Wallet.net](https://github.com/Glasswalker/Wallet.Net)
+* [BitNet](http://sourceforge.net/p/bitnet/code/HEAD/tree/trunk/)
+
+## Miners
+* [MultiMiner](https://github.com/nwoolls/MultiMiner)
+* [SharpMiner](https://github.com/boussena/Sharp-Miner)
+* [MinimalBitcoinMiner](https://github.com/lithander/Minimal-Bitcoin-Miner)
