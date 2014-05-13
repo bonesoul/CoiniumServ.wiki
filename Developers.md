@@ -1,4 +1,4 @@
-If something is wrong here/doesn't work right, yell at [raistlinthewiz](/raistlinthewiz) (**raistlinthewiz** on synIRC).
+If something is wrong here/doesn't work right, yell at [raistlinthewiz](/raistlinthewiz) (**raistlinthewiz** on freenode).
 
 ## git configuration
 
