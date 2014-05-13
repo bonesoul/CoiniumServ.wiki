@@ -16,9 +16,16 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 
 ## Stratum
 * [Documentation](http://mining.bitcoin.cz/stratum-mining)
-* [Documentation 2](https://www.btcguild.com/new_protocol.php) [\[mirror\]](https://github.com/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
+* [Documentation](https://www.btcguild.com/new_protocol.php) [\[mirror\]](https://github.com/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
 
 ## XPT
 * No official docs.
 * In use by PrimeCoin/MemmoryCoin/BitShares based coins/pools.
 * [Reference Implementation](https://github.com/jh000/xptProxy/blob/master/src/xptProxy/xptClient.cpp)
+
+# Merkle Trees
+* [Wikipedia article](http://en.wikipedia.org/wiki/Merkle_tree)
+* [Article #1](http://blog.coinium.org/news/technical/technical-bitcoin-merkle-roots-merkle-trees/)
+* [Article #2](http://chrispacia.wordpress.com/2013/09/02/bitcoin-mining-explained-like-youre-five-part-2-mechanics/)
+* [Article #3](http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html)
+* [Video - Merkle roots and merkle trees](http://www.youtube.com/watch?v=gUwXCt1qkBU)
