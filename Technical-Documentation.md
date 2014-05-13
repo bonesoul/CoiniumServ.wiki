@@ -58,6 +58,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [Fcoin](https://github.com/jkoberg/FCoin)
 * [BitcoinCS](https://bitcoincs.codeplex.com/)
 * [bitcoindotnet](http://bitcoindotnet.codeplex.com/)
+* [BitcoinPCL](http://bitcoinpcl.codeplex.com/)
 
 ## Libraries & Wrappers
 * [Bitcoin-Tool](https://github.com/mb300sd/Bitcoin-Tool)
