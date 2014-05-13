@@ -30,6 +30,18 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * [Article #3](http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html)
 * [Video - Merkle roots and merkle trees](http://www.youtube.com/watch?v=gUwXCt1qkBU)
 
+# Difficulty
+* https://en.bitcoin.it/wiki/Difficulty
+* [Understanding nbits from stratum](http://stackoverflow.com/questions/22059359/trying-to-understand-nbits-value-from-stratum-protocol)
+
+# Coinbase Transaction
+* https://en.bitcoin.it/wiki/Transactions#Generation
+* [Format of coinbase transaction](http://bitcoin.stackexchange.com/questions/20721/what-is-the-format-of-coinbase-transaction)
+* [How to decode coinbase transaction](http://bitcoin.stackexchange.com/questions/21557/how-to-fully-decode-a-coinbase-transaction)
+
+## Script
+* https://en.bitcoin.it/wiki/Script
+
 # Implementations
 Here is some reference implementations mostly which .net & c# based grouped by categories.
 
