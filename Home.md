@@ -4,7 +4,7 @@
 * [Building & Running](https://github.com/CoiniumServ/CoiniumServ/wiki/Building-&-Running)
 
 ## Developers
-* [Developer Guide](/CoiniumServ/CoiniumServ/wiki/Developer-Guide)
+* [Developer's Guide](/CoiniumServ/CoiniumServ/wiki/FAQ)
 
 ## Technical
 * [Straum Protocol](/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
