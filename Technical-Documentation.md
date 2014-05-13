@@ -32,3 +32,14 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 
 # Implementations
 Here is some reference implementations mostly which .net & c# based grouped by categories.
+
+## Bitcoin Clients
+* [BitcoinSharp](https://code.google.com/p/bitcoinsharp/) [\[mirror\]](https://github.com/CoiniumServ/BitcoinSharp)
+* [BitSharp](https://github.com/pmlyon/BitSharp)
+* [NBitcoin](https://github.com/NicolasDorier/NBitcoin)
+* [Fcoin](https://github.com/jkoberg/FCoin)
+
+## Libraries
+* [Bitcoin-Tool](https://github.com/mb300sd/Bitcoin-Tool)
+* [BitcoinRpcSharp](https://github.com/BitKoot/BitcoinRpcSharp)
+* [BitcoinLib](https://github.com/GeorgeKimionis/BitcoinLib)
