@@ -31,7 +31,7 @@ xbuild build/CoiniumServ.sln
 mono CoiniumServ/CoiniumServ.exe
 ```
 
-####½ How can I monitor the process and keep it running?
+##### How can I monitor the process and keep it running?
 
 You can use [supervisor](http://supervisord.org/) for that.
 
