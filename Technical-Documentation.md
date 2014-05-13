@@ -67,6 +67,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [Wallet.net](https://github.com/Glasswalker/Wallet.Net)
 * [BitNet](http://sourceforge.net/p/bitnet/code/HEAD/tree/trunk/)
 * [MonoBitcoind](https://github.com/nrjudson/MonoBitcoind)
+* [xbt](https://github.com/williamsgary/xbt)
 
 ## Miners
 * [MultiMiner](https://github.com/nwoolls/MultiMiner)
