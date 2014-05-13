@@ -16,4 +16,4 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 
 ## Stratum
 * [Documentation](http://mining.bitcoin.cz/stratum-mining)
-* [Documentation 2](https://www.btcguild.com/new_protocol.php) [mirror]()
+* [Documentation 2](https://www.btcguild.com/new_protocol.php) [\[mirror\]](https://github.com/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
