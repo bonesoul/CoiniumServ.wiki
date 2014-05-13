@@ -1,7 +1,7 @@
 ## General
 * [Master Plan](/CoiniumServ/CoiniumServ/wiki/Master-Plan)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
-* [Building & Running](/CoiniumServ/CoiniumServ/wiki/Building-Running)
+* [Building & Running](https://github.com/CoiniumServ/CoiniumServ/wiki/Building-&-Running)
 
 ## Developers
 * [Developer Guide](/CoiniumServ/CoiniumServ/wiki/Developer-Guide)
