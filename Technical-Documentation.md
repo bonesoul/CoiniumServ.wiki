@@ -15,7 +15,7 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * [BIP23 - blocktemplate extensions](https://github.com/bitcoin/bips/blob/master/bip-0023.mediawiki)
 
 ## Coin
-* [Specification](https://en.bitcoin.it/wiki/Protocol_specification#Merkle_Trees)
+* [Bitcoin Protocol Specification](https://en.bitcoin.it/wiki/Protocol_specification)
 
 ## Stratum
 * [Documentation](http://mining.bitcoin.cz/stratum-mining)
@@ -30,6 +30,7 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 
 # Merkle Trees
 * [Wikipedia article](http://en.wikipedia.org/wiki/Merkle_tree)
+* [Bitcoin wiki](https://en.bitcoin.it/wiki/Protocol_specification#Merkle_Trees)
 * [Article #1](http://blog.coinium.org/news/technical/technical-bitcoin-merkle-roots-merkle-trees/)
 * [Article #2](http://chrispacia.wordpress.com/2013/09/02/bitcoin-mining-explained-like-youre-five-part-2-mechanics/)
 * [Article #3](http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html)
