@@ -14,6 +14,9 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * [BIP22 - blocktemplate](https://github.com/bitcoin/bips/blob/master/bip-0022.mediawiki)
 * [BIP23 - blocktemplate extensions](https://github.com/bitcoin/bips/blob/master/bip-0023.mediawiki)
 
+## Coin
+* [Specification](https://en.bitcoin.it/wiki/Protocol_specification#Merkle_Trees)
+
 ## Stratum
 * [Documentation](http://mining.bitcoin.cz/stratum-mining)
 * [Documentation](https://www.btcguild.com/new_protocol.php) [\[mirror\]](https://github.com/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
