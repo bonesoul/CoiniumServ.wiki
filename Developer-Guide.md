@@ -1,5 +1,3 @@
-If something is wrong here/doesn't work right, yell at [raistlinthewiz](/raistlinthewiz) (**raistlinthewiz** on freenode).
-
 ### git configuration
 
 #### Line endings
