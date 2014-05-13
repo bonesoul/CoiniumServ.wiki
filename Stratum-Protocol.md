@@ -89,3 +89,4 @@ Methods:
 * mining.notify        : Used to push new work to the miner.  Previous work should be aborted if Clean Jobs = true!
 * mining.submit        : Used to submit shares
 * mining.set_difficulty: Used to signal the miner to stop submitting shares under the new difficulty.
+* mining.get_transactions: Used to fetch all the transactions inside the current block to verify them. 
