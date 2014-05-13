@@ -4,4 +4,7 @@ In this document we'll be addressing the motivation behind CoiniumServ and prese
 
 ## The motivation
 
-So you'll be most likely asking the reasoning behind yet another pool-server when there exists lovely ones like [python-stratum](https://github.com/slush0/stratum-mining), [python-stratum-continued](https://github.com/Crypto-Expert/stratum-mining), [nomp](https://github.com/zone117x/node-open-mining-portal) and side-projects like [mpos](https://github.com/MPOS/php-mpos).
+So you'll be most likely asking the reasoning behind yet another pool-server when there exists lovely ones like [python-stratum](https://github.com/slush0/stratum-mining), [python-stratum-continued](https://github.com/Crypto-Expert/stratum-mining), [nomp](https://github.com/zone117x/node-open-mining-portal) and side-projects like [mpos](https://github.com/MPOS/php-mpos). First of all we already love those projects (especially Open Source ones that contributed the community) and using them.
+
+Though for us today Bitcoin is just like the Internet in 1996, so we expect a huge evolution if in upcoming years. Said so, Bitcoins and alternative crypto currencies deserves a better pool-software that has a proper development model and plan.
+
