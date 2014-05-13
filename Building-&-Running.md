@@ -1,0 +1,32 @@
+This document covers the instructions for building CoiniumServ.
+
+## Windows
+
+## Linux
+
+You can build and run CoiniumServ with [mono](http://www.go-mono.com).
+
+### Ubutu
+
+To get using CoiniumServ under Ubuntu, follow these steps;
+
+```
+sudo apt-get install mono-complete
+git clone https://github.com/CoiniumServ/CoiniumServ.git
+cd CoiniumServ
+git submodule init
+git submodule update
+mozroots --import --ask-remove 
+mono build/.nuget/NuGet.exe restore
+xbuild build/CoiniumServ.sln
+mono CoiniumServ/CoiniumServ.exe
+```
+
+#### How can I monitor the process and keep it running?
+
+You can use [supervisor](http://supervisord.org/) for that.
+
+#### Errors
+
+##### Nuget error: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure
+You have to fix [your](http://stackoverflow.com/questions/15181888/nuget-on-linux-error-getting-response-stream/16589218#16589218) [certificates](http://stackoverflow.com/questions/10781279/c-sharp-the-authentication-or-decryption-has-failed-error-while-using-twitt/11451213#11451213).
