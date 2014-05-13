@@ -17,6 +17,8 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 ## Stratum
 * [Documentation](http://mining.bitcoin.cz/stratum-mining)
 * [Documentation](https://www.btcguild.com/new_protocol.php) [\[mirror\]](https://github.com/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
+* [Is it possible for miners to know mining-address?](http://bitcoin.stackexchange.com/a/20547/8899)
+* [Full breakdown of stratum client communication](http://bitcoin.stackexchange.com/questions/22929/full-example-data-for-scrypt-stratum-client)
 
 ## XPT
 * No official docs.
@@ -36,8 +38,12 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 
 # Coinbase Transaction
 * https://en.bitcoin.it/wiki/Transactions#Generation
+* [What is coinbase?](http://bitcoin.stackexchange.com/a/4572/8899)
 * [Format of coinbase transaction](http://bitcoin.stackexchange.com/questions/20721/what-is-the-format-of-coinbase-transaction)
 * [How to decode coinbase transaction](http://bitcoin.stackexchange.com/questions/21557/how-to-fully-decode-a-coinbase-transaction)
+* [Format of coinbase input scripts](http://bitcoin.stackexchange.com/questions/4990/what-is-the-format-of-coinbase-input-scripts)
+* [Decision behind that the coinbase field can have arbitrary data](http://bitcoin.stackexchange.com/questions/11275/what-was-the-design-decision-behind-that-the-coinbase-field-can-have-arbitrary-d)
+
 
 ## Script
 * https://en.bitcoin.it/wiki/Script
