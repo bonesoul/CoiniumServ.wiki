@@ -17,3 +17,8 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 ## Stratum
 * [Documentation](http://mining.bitcoin.cz/stratum-mining)
 * [Documentation 2](https://www.btcguild.com/new_protocol.php) [\[mirror\]](https://github.com/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
+
+## XPT
+* No official docs.
+* In use by PrimeCoin/MemmoryCoin/BitShares based coins/pools.
+* [Reference Implementation](https://github.com/jh000/xptProxy/blob/master/src/xptProxy/xptClient.cpp)
