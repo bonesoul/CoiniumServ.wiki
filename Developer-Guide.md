@@ -1,4 +1,4 @@
-If something is wrong here/doesn't work right, yell at [raistlinthewiz](/raistlinthewiz) (**raistlinthewiz** on freenode) or [ahmed_](/ahmed_) (**ahmed_** on freenode) in the #coinium-dev channel.
+If something is wrong here/doesn't work right, yell at [raistlinthewiz](/raistlinthewiz) (**raistlinthewiz** on freenode) or [ahmed_bodi](/ahmed_bodi) (**ahmed_** on freenode) in the #coinium-dev channel.
 
 ### git configuration
 
