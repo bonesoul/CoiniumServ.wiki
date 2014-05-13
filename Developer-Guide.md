@@ -1,4 +1,4 @@
-If something is wrong here/doesn't work right, yell at [raistlinthewiz](/raistlinthewiz) (**raistlinthewiz** on freenode) or [ahmed_bodi](/ahmed_bodi) (**ahmed_** on freenode) in the #coinium-dev channel.
+Drop in [#coinium-dev](http://webchat.freenode.net/?channels=%23coinium-dev&prompt=1&uio=OT10cnVlde) channel in freenode for dev-talk.
 
 ### git configuration
 
