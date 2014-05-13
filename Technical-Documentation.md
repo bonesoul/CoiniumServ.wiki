@@ -29,3 +29,6 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * [Article #2](http://chrispacia.wordpress.com/2013/09/02/bitcoin-mining-explained-like-youre-five-part-2-mechanics/)
 * [Article #3](http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html)
 * [Video - Merkle roots and merkle trees](http://www.youtube.com/watch?v=gUwXCt1qkBU)
+
+# Implementations
+Here is some reference implementations mostly which .net & c# based grouped by categories.
