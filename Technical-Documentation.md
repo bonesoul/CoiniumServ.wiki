@@ -36,6 +36,9 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * [Article #3](http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html)
 * [Video - Merkle roots and merkle trees](http://www.youtube.com/watch?v=gUwXCt1qkBU)
 
+# Structures
+* [TX](https://en.bitcoin.it/wiki/Protocol_specification#tx)
+
 # Difficulty
 * https://en.bitcoin.it/wiki/Difficulty
 * [Understanding nbits from stratum](http://stackoverflow.com/questions/22059359/trying-to-understand-nbits-value-from-stratum-protocol)
