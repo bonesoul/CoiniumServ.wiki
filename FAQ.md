@@ -6,7 +6,7 @@ You'll need a C# compiler. Use either [Microsoft Visual Studio](http://www.micro
 
 **I want to help the project - where should I start?**
 
-First off, read [this](/CoiniumServ/coinium/wiki/Developers), our [source code](/CoiniumServ/coinium/tree/develop/src) and [docs](/CoiniumServ/coinium/tree/develop/docs).
+First off, read [this](/CoiniumServ/CoiniumServ/wiki/Developers), our [source code](/CoiniumServ/CoiniumServ/tree/develop/src) and [docs](/CoiniumServ/CoiniumServ/tree/develop/docs).
 
 We will probably only consider adding collaborators to the repository if you exhibit reasonable knowledge and help out in a big way. You can send us *any* pull-requests if you're not a collaborator.
 
@@ -16,11 +16,11 @@ Try to start something on your own by hacking around or talk to the people on IR
 
 **Okay, what needs to be done next?**
 
-At the time we don't have any specific to-do lists - we're just hacking around to get in-game. Best to just start on the [Issues page](/CoiniumServ/coinium/issues) and try to fix stuff.
+At the time we don't have any specific to-do lists - we're just hacking around to get in-game. Best to just start on the [Issues page](/CoiniumServ/CoiniumServ/issues) and try to fix stuff.
 
 **I've found a bug / some feature is not working**
 
-Please report it on the [Issues page](/CoiniumServ/coinium/issues).
+Please report it on the [Issues page](/CoiniumServ/CoiniumServ/issues).
 
 **I've fixed a bug / got a new feature**
 
@@ -35,5 +35,5 @@ Check [help.github.com](http://help.github.com). Also, Google and (primarily) [S
 If you previously setup a remote upstream, just do:
 
 ```
-git remote set-url upstream git://github.com/CoiniumServ/coinium.git
+git remote set-url upstream git://github.com/CoiniumServ/CoiniumServ.git
 ```
