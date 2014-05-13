@@ -36,7 +36,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 ## Bitcoin Clients
 * [BitcoinSharp](https://code.google.com/p/bitcoinsharp/) [\[mirror\]](https://github.com/CoiniumServ/BitcoinSharp)
 * [BitSharp](https://github.com/pmlyon/BitSharp)
-* [NBitcoin](https://github.com/NicolasDorier/NBitcoin)
+* [NBitcoin](https://github.com/NicolasDorier/NBitcoin) [\[Guide\]](http://www.codeproject.com/Articles/768412/NBitcoin-The-most-complete-Bitcoin-port-Part-Crypt)
 * [Fcoin](https://github.com/jkoberg/FCoin)
 * [BitcoinCS](https://bitcoincs.codeplex.com/)
 
@@ -48,6 +48,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [WalletClient](https://github.com/chriswill/WalletClient)
 * [Wallet.net](https://github.com/Glasswalker/Wallet.Net)
 * [BitNet](http://sourceforge.net/p/bitnet/code/HEAD/tree/trunk/)
+* [MonoBitcoind](https://github.com/nrjudson/MonoBitcoind)
 
 ## Miners
 * [MultiMiner](https://github.com/nwoolls/MultiMiner)
