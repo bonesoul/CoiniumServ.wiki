@@ -1,8 +1,8 @@
 If something is wrong here/doesn't work right, yell at [raistlinthewiz](/raistlinthewiz) (**raistlinthewiz** on freenode).
 
-## git configuration
+### git configuration
 
-### Line endings
+#### Line endings
 
 In your `.gitconfig`, you need to set `core.autocrlf` to `input`, like so:
 
@@ -14,7 +14,7 @@ This will convert line endings to LF when committing (the standard) and back to 
 
 If you don't want this to be the top-level configuration for git, just remove the `--global` bit (but make sure you change it when your current directory is in a/the coinium repository). If you choose to do it this way, you must make sure it is set on your copy of *all* coinium repositories (main/documentation/site/etc.)
 
-## Forking
+### Forking
 
 See [here](http://help.github.com/fork-a-repo) for help. Once you've made a fork, add a remote repository pointing to the primary upstream repository with `git remote add upstream git://github.com/CoiniumServ/CoiniumServ.git`. Then you can continually use `git pull upstream master` to keep in-sync with the changes made upstream.
 
@@ -22,11 +22,11 @@ Only after you pull upstream into your master should you push to your fork and o
 
 If you are going to delete your fork, you **must delete or close any pending pull requests** (or wait for them to be merged). GitHub doesn't like it when you do that.
 
-## Conflicting merge commits
+### Conflicting merge commits
 
 When merging a conflicting branch with upstream, do **not** remove the automatically-inserted list (in the commit message) of conflicting files.
 
-## Pull requests
+### Pull requests
 
 A **pull request (PR)** is the primary way to push your changes upstream. We encourage you to send us anything that you deem appropriate for the master branch. We do not accept requests from a fork that is not up-to-date with upstream, so please don't send them unless you're fully up-to-date (this is to prevent rogue merges where one branch breaks something upstream, due to conflicting with upstream or (more often) in some other obtuse, generally unexplainable cases). If you need help sending a PR, see [here](http://help.github.com/send-pull-requests).
 
