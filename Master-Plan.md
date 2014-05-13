@@ -16,8 +16,10 @@ Though for us today Bitcoin is just like the Internet in 1996, so we expect a hu
 
 ### Framework compatibility
 
-## Protocols
+## Layered Architecture
 
 ## Modularity
+
+## Protocols
 
 ## Persistance & Storage
