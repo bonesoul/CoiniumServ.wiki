@@ -1,19 +1,21 @@
 This document covers the instructions for building CoiniumServ.
 
+## Compiling
+
 You'll need a C# compiler. Use either [Microsoft Visual Studio](http://www.microsoft.com/visualstudio/en-us/products) or [MonoDevelop](http://monodevelop.com/Download). If you can't figure it out with that, we're not likely to help unless it's an error in the build files.
 
-## Windows
+### Windows
 Install Visual Studio 2012 or over
 Open SLN File in Visual Studio
 Run Publishing Wizard and choose Output Directory
 Once completed close Visual Studio and CD to the Output Directory
 Run CoiniumServ 
 
-## Linux
+### Linux
 
 You can build and run CoiniumServ with [mono](http://www.go-mono.com).
 
-### Ubutu
+#### Ubutu
 
 To get using CoiniumServ under Ubuntu, follow these steps;
 
@@ -29,14 +31,14 @@ xbuild build/CoiniumServ.sln
 mono CoiniumServ/CoiniumServ.exe
 ```
 
-#### How can I monitor the process and keep it running?
+####½ How can I monitor the process and keep it running?
 
 You can use [supervisor](http://supervisord.org/) for that.
 
-#### Errors
+##### Errors
 
-##### Nuget: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure
+###### Nuget: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure
 You have to fix [your](http://stackoverflow.com/questions/15181888/nuget-on-linux-error-getting-response-stream/16589218#16589218) [certificates](http://stackoverflow.com/questions/10781279/c-sharp-the-authentication-or-decryption-has-failed-error-while-using-twitt/11451213#11451213).
 
-##### Nuget: “Could not load type ‘NuGet.Commands.ProjectFactory’ from assembly ‘NuGet, Version=2.0.30619.9000, Culture=neutral, PublicKeyToken=null’.”
+###### Nuget: “Could not load type ‘NuGet.Commands.ProjectFactory’ from assembly ‘NuGet, Version=2.0.30619.9000, Culture=neutral, PublicKeyToken=null’.”
 Check [this](http://monomvc.wordpress.com/2012/03/06/nuget-on-mono/#comment-43) and [this](https://nuget.codeplex.com/workitem/1271) for solution.
