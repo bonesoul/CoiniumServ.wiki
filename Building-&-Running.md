@@ -1,6 +1,11 @@
 This document covers the instructions for building CoiniumServ.
 
 ## Windows
+Install Visual Studio 2012 or over
+Open SLN File in Visual Studio
+Run Publishing Wizard and choose Output Directory
+Once completed close Visual Studio and CD to the Output Directory
+Run CoiniumServ 
 
 ## Linux
 
