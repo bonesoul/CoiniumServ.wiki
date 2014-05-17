@@ -1,33 +1,5 @@
 Here you find a list of technical documentation & stuff.
 
-# Protocols
-
-Pool servers and miner softwares support different mining-protocols. You can find an up to date list of them [here](https://en.bitcoin.it/wiki/Poolservers). Feel free to implement support for a protocol if CoiniumServ miss it.
-
-## Getwork
-* [Documentation](https://en.bitcoin.it/wiki/Getwork)
-* [Developer's reference](https://github.com/sinisterchipmunk/bitpool/wiki/Bitcoin-Mining-Pool-Developer's-Reference)
-* [Bitcointalk topic](https://bitcointalk.org/index.php?topic=51281.0)
-
-## GetBlockTemplate
-* [Documentation](https://en.bitcoin.it/wiki/Getblocktemplate)
-* [BIP22 - blocktemplate](https://github.com/bitcoin/bips/blob/master/bip-0022.mediawiki)
-* [BIP23 - blocktemplate extensions](https://github.com/bitcoin/bips/blob/master/bip-0023.mediawiki)
-
-## Coin
-* [Bitcoin Protocol Specification](https://en.bitcoin.it/wiki/Protocol_specification)
-
-## Stratum
-* [Documentation](http://mining.bitcoin.cz/stratum-mining)
-* [Documentation](https://www.btcguild.com/new_protocol.php) [\[mirror\]](https://github.com/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
-* [Is it possible for miners to know mining-address?](http://bitcoin.stackexchange.com/a/20547/8899)
-* [Full breakdown of stratum client communication](http://bitcoin.stackexchange.com/questions/22929/full-example-data-for-scrypt-stratum-client)
-
-## XPT
-* No official docs.
-* In use by PrimeCoin/MemmoryCoin/BitShares based coins/pools.
-* [Reference Implementation](https://github.com/jh000/xptProxy/blob/master/src/xptProxy/xptClient.cpp)
-
 # Merkle Trees
 * [Wikipedia article](http://en.wikipedia.org/wiki/Merkle_tree)
 * [Bitcoin wiki](https://en.bitcoin.it/wiki/Protocol_specification#Merkle_Trees)
@@ -52,35 +24,5 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * [Format of coinbase input scripts](http://bitcoin.stackexchange.com/questions/4990/what-is-the-format-of-coinbase-input-scripts)
 * [Decision behind that the coinbase field can have arbitrary data](http://bitcoin.stackexchange.com/questions/11275/what-was-the-design-decision-behind-that-the-coinbase-field-can-have-arbitrary-d)
 
-
 ## Script
 * https://en.bitcoin.it/wiki/Script
-
-# Implementations
-Here is some reference implementations mostly which .net & c# based grouped by categories.
-
-## Bitcoin Clients
-* [BitcoinSharp](https://code.google.com/p/bitcoinsharp/) [\[mirror\]](https://github.com/CoiniumServ/BitcoinSharp)
-* [BitSharp](https://github.com/pmlyon/BitSharp)
-* [NBitcoin](https://github.com/NicolasDorier/NBitcoin) [\[Guide\]](http://www.codeproject.com/Articles/768412/NBitcoin-The-most-complete-Bitcoin-port-Part-Crypt)
-* [Fcoin](https://github.com/jkoberg/FCoin)
-* [BitcoinCS](https://bitcoincs.codeplex.com/)
-* [bitcoindotnet](http://bitcoindotnet.codeplex.com/)
-* [BitcoinPCL](http://bitcoinpcl.codeplex.com/)
-
-## Libraries & Wrappers
-* [Bitcoin-Tool](https://github.com/mb300sd/Bitcoin-Tool)
-* [BitcoinRpcSharp](https://github.com/BitKoot/BitcoinRpcSharp)
-* [BitcoinLib](https://github.com/GeorgeKimionis/BitcoinLib)
-* [Bitcoin.net](https://github.com/mb300sd/Bitcoin.NET)
-* [WalletClient](https://github.com/chriswill/WalletClient)
-* [Wallet.net](https://github.com/Glasswalker/Wallet.Net)
-* [BitNet](http://sourceforge.net/p/bitnet/code/HEAD/tree/trunk/)
-* [MonoBitcoind](https://github.com/nrjudson/MonoBitcoind)
-* [xbt](https://github.com/williamsgary/xbt)
-* [bitcoin-wrapper](https://github.com/LarsHoldgaard/bitcoin-wrapper)
-
-## Miners
-* [MultiMiner](https://github.com/nwoolls/MultiMiner)
-* [SharpMiner](https://github.com/boussena/Sharp-Miner)
-* [MinimalBitcoinMiner](https://github.com/lithander/Minimal-Bitcoin-Miner)
