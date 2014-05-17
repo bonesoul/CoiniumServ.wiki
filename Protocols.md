@@ -25,3 +25,6 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * No official docs.
 * In use by PrimeCoin/MemmoryCoin/BitShares based coins/pools.
 * [Reference Implementation](https://github.com/jh000/xptProxy/blob/master/src/xptProxy/xptClient.cpp)
+
+## Wireshark Dissector
+* [Wireshark Dissector](https://github.com/lbotsch/wireshark-bitcoin)
