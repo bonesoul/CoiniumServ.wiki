@@ -38,6 +38,7 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 
 # Structures
 * [TX](https://en.bitcoin.it/wiki/Protocol_specification#tx)
+* [BlockHeader](https://en.bitcoin.it/wiki/Protocol_specification#Block_Headers)
 
 # Difficulty
 * https://en.bitcoin.it/wiki/Difficulty
