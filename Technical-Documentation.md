@@ -3,7 +3,7 @@ Here you find a list of technical documentation & stuff.
 * [Protocols](https://github.com/CoiniumServ/CoiniumServ/wiki/Protocols)
 * [Implementations](https://github.com/CoiniumServ/CoiniumServ/wiki/Implementations)
 
-## Merkle Trees
+#### Merkle Trees
 * [Wikipedia article](http://en.wikipedia.org/wiki/Merkle_tree)
 * [Bitcoin wiki](https://en.bitcoin.it/wiki/Protocol_specification#Merkle_Trees)
 * [Article #1](http://blog.coinium.org/news/technical/technical-bitcoin-merkle-roots-merkle-trees/)
@@ -11,11 +11,11 @@ Here you find a list of technical documentation & stuff.
 * [Article #3](http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html)
 * [Video - Merkle roots and merkle trees](http://www.youtube.com/watch?v=gUwXCt1qkBU)
 
-## Structures
+#### Structures
 * [TX](https://en.bitcoin.it/wiki/Protocol_specification#tx)
 * [BlockHeader](https://en.bitcoin.it/wiki/Protocol_specification#Block_Headers)
 
-## Difficulty
+#### Difficulty
 * https://en.bitcoin.it/wiki/Difficulty
 * [Understanding nbits from stratum](http://stackoverflow.com/questions/22059359/trying-to-understand-nbits-value-from-stratum-protocol)
 
@@ -27,5 +27,5 @@ Here you find a list of technical documentation & stuff.
 * [Format of coinbase input scripts](http://bitcoin.stackexchange.com/questions/4990/what-is-the-format-of-coinbase-input-scripts)
 * [Decision behind that the coinbase field can have arbitrary data](http://bitcoin.stackexchange.com/questions/11275/what-was-the-design-decision-behind-that-the-coinbase-field-can-have-arbitrary-d)
 
-## Script
+#### Script
 * https://en.bitcoin.it/wiki/Script
