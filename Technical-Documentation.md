@@ -1,6 +1,9 @@
 Here you find a list of technical documentation & stuff.
 
-# Merkle Trees
+* [Protocols](https://github.com/CoiniumServ/CoiniumServ/wiki/Protocols)
+* [Implementations](https://github.com/CoiniumServ/CoiniumServ/wiki/Implementations)
+
+## Merkle Trees
 * [Wikipedia article](http://en.wikipedia.org/wiki/Merkle_tree)
 * [Bitcoin wiki](https://en.bitcoin.it/wiki/Protocol_specification#Merkle_Trees)
 * [Article #1](http://blog.coinium.org/news/technical/technical-bitcoin-merkle-roots-merkle-trees/)
@@ -8,15 +11,15 @@ Here you find a list of technical documentation & stuff.
 * [Article #3](http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html)
 * [Video - Merkle roots and merkle trees](http://www.youtube.com/watch?v=gUwXCt1qkBU)
 
-# Structures
+## Structures
 * [TX](https://en.bitcoin.it/wiki/Protocol_specification#tx)
 * [BlockHeader](https://en.bitcoin.it/wiki/Protocol_specification#Block_Headers)
 
-# Difficulty
+## Difficulty
 * https://en.bitcoin.it/wiki/Difficulty
 * [Understanding nbits from stratum](http://stackoverflow.com/questions/22059359/trying-to-understand-nbits-value-from-stratum-protocol)
 
-# Coinbase Transaction
+#### Coinbase Transaction
 * https://en.bitcoin.it/wiki/Transactions#Generation
 * [What is coinbase?](http://bitcoin.stackexchange.com/a/4572/8899)
 * [Format of coinbase transaction](http://bitcoin.stackexchange.com/questions/20721/what-is-the-format-of-coinbase-transaction)
