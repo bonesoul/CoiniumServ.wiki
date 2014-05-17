@@ -7,5 +7,5 @@
 * [Developer's Guide](/CoiniumServ/CoiniumServ/wiki/FAQ)
 
 ## Technical
-* [Straum Protocol](/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
+* [Stratum Protocol](/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
 * [Technical Documentation](/CoiniumServ/CoiniumServ/wiki/Technical-Documentation)
