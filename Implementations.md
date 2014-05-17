@@ -26,3 +26,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [MultiMiner](https://github.com/nwoolls/MultiMiner)
 * [SharpMiner](https://github.com/boussena/Sharp-Miner)
 * [MinimalBitcoinMiner](https://github.com/lithander/Minimal-Bitcoin-Miner)
+
+## Servers
+* [SockThing](https://github.com/fireduck64/SockThing)
+* [PoolServerJ](https://github.com/bypassfuture/poolserverj)
