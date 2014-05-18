@@ -16,11 +16,11 @@ Here you find a list of technical documentation & stuff.
 * [BlockHeader](https://en.bitcoin.it/wiki/Protocol_specification#Block_Headers)
 
 #### Difficulty
-* https://en.bitcoin.it/wiki/Difficulty
+* [Difficulty](https://en.bitcoin.it/wiki/Difficulty)
 * [Understanding nbits from stratum](http://stackoverflow.com/questions/22059359/trying-to-understand-nbits-value-from-stratum-protocol)
 
 #### Coinbase Transaction
-* https://en.bitcoin.it/wiki/Transactions#Generation
+* [Generation](https://en.bitcoin.it/wiki/Transactions#Generation)
 * [What is coinbase?](http://bitcoin.stackexchange.com/a/4572/8899)
 * [Format of coinbase transaction](http://bitcoin.stackexchange.com/questions/20721/what-is-the-format-of-coinbase-transaction)
 * [How to decode coinbase transaction](http://bitcoin.stackexchange.com/questions/21557/how-to-fully-decode-a-coinbase-transaction)
@@ -28,4 +28,4 @@ Here you find a list of technical documentation & stuff.
 * [Decision behind that the coinbase field can have arbitrary data](http://bitcoin.stackexchange.com/questions/11275/what-was-the-design-decision-behind-that-the-coinbase-field-can-have-arbitrary-d)
 
 #### Script
-* https://en.bitcoin.it/wiki/Script
+* [Script](https://en.bitcoin.it/wiki/Script)
