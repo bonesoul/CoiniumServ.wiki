@@ -46,3 +46,15 @@ CoiniumServ uses a layered architecture for persistance & storage systems and yo
 ##### Multipool & Automatic Trading Support
 
 We build the CoiniumServ from the start with the idea of supporting multipools and automatic trading support. We'll have a basic trading engine module that you can extend for your needs.
+
+##### Unified Mining Port
+
+We eventually want to implement support for unified ports which the code will just identify the user supplied wallet address to determine the coin he wants to mine. This will allow easier configuration of the server.
+
+##### Unified Protocols Port 
+
+We want to implement such functionality that CoiniumServ will identify if the miner is using getwork, stratum or some other protocol and able to operate them over a single network port.
+
+##### MPOS Mode
+
+CoiniumServ by default will have it's own payment processor and web-frontend module but additionally, we'll support [MPOS](https://github.com/MPOS/php-mpos) mode to let you handle payments using it.
