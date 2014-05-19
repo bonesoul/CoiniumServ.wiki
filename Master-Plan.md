@@ -14,15 +14,18 @@ Though for us today Bitcoin is just like the Internet in 1996, so we expect a hu
 
 Although python and javascript (node.js) are great choices, we feel they are a bit hacky and instead decided to go for a more conservative and dictative language - C#. With the [Rosyln](http://roslyn.codeplex.com/) and [.net native](http://blogs.msdn.com/b/dotnet/archive/2014/04/02/announcing-net-native-preview.aspx) on the horizon, we think C# has great potential that we can use within the project.
 
-##### The framework - Mono vs DotNet
+##### The framework - Mono vs dotNet
 
-CoiniumServ is built from ground up with the idea of supporting both DotNet and Mono frameworks. Basically you can run CoiniumServ over any platform that has Mono or DotNet support; Windows, Linux, MacOS and so on.
+CoiniumServ is built from ground up with the idea of supporting both DotNet and Mono frameworks. Basically you can run CoiniumServ over any platform that has Mono or dotNet support; Windows, Linux, MacOS and so on.
 
 ###### LINQ usage
 
 We want CoiniumServ to support as many possible platform as possible, so just in order to be able to target Mono 2.8, we strictly don't use LINQ. Even more as LINQ adds another layer of computing, this decision has performance-wise outcomes too.
 
-##### Framework compatibility
+Right now, CoiniumServ supports these frameworks and our continous integration systems covers these;
+* Mono 2.8 - covered by [travis](https://travis-ci.org/CoiniumServ/CoiniumServ) with MacOS builds
+* Mono 3.x  - covered by [travis](https://travis-ci.org/CoiniumServ/CoiniumServ) with MacOS builds
+* dotNet 4.x & 4.5.x - covered by [appveyor](https://ci.appveyor.com/project/raistlinthewiz/coiniumserv) with Windows 2012 builds
 
 ##### Layered Architecture
 
