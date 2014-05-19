@@ -29,10 +29,20 @@ Right now, CoiniumServ supports these frameworks and our continous integration s
 
 ##### Layered Architecture
 
+CoiniumServ uses a layered architecture with multiple layers of functionality that you can replace / use.
+
 ##### Modularity
+
+Modularity is one of the important concepts we follow within the code - which basically allows us to write coded that is independent of each other. This will allow you to write new modules of functionality or extend existing ones.
 
 ##### Protocols
 
+We want CoiniumServ support every available mining protocol that exists on the planet and once we achieve this target, we have plans to develop new protocols with extended functionality.
+
 ##### Persistance & Storage
 
+CoiniumServ uses a layered architecture for persistance & storage systems and you'll be able to use your choise of database engine.
+
 ##### Multipool & Automatic Trading Support
+
+We build the CoiniumServ from the start with the idea of supporting multipools and automatic trading support. We'll have a basic trading engine module that you can extend for your needs.
