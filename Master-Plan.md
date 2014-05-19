@@ -23,3 +23,5 @@ Though for us today Bitcoin is just like the Internet in 1996, so we expect a hu
 ## Protocols
 
 ## Persistance & Storage
+
+## Multipool
