@@ -58,3 +58,11 @@ We want to implement such functionality that CoiniumServ will identify if the mi
 ##### MPOS Mode
 
 CoiniumServ by default will have it's own payment processor and web-frontend module but additionally, we'll support [MPOS](https://github.com/MPOS/php-mpos) mode to let you handle payments using it.
+
+##### Upstream Proxy & Proxy Mode
+
+You'll be route the worker hashes to another pool just to get started your pool or build a service like [betarigs](http://www.betarigs.com/).
+
+##### Merged Mining
+
+We want to implement merged-mining support once we are all done with the base work.
