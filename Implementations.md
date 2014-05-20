@@ -45,12 +45,17 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [bitpool](https://github.com/sinisterchipmunk/bitpool)
 * [pool-server](https://github.com/Intel/poolserver)
 * [powerpool](https://github.com/simplecrypto/powerpool)
-
 * [SockThing](https://github.com/fireduck64/SockThing)
 * [PoolServerJ](https://github.com/bypassfuture/poolserverj)
+* [proxypool](https://github.com/dogestreet/proxypool)
+* [Intel PoolServer] (https://github.com/Intel/poolserver)
+* [Pudinpop Pool] (https://github.com/doublec/bitcoin-pool)
+* [MultiMner] (https://github.com/CFSworks/multiminer/)
+* [DLunch PoolServer] (https://github.com/dlunch/poolserver)
+* [Pool Dance] (https://github.com/elima/pool-dance/)
+* [Eloipool] (https://github.com/give-me-coins/eloipool-scrypt)
 
 ### Proxy
-* [proxypool](https://github.com/dogestreet/proxypool)
 * [stratum-proxy](https://github.com/TigerND/node-stratum-proxy)
 * [stratum-proxy](https://github.com/Stratehm/stratum-proxy)
 * [stratum-mining-proxy](https://github.com/CryptoManiac/stratum-mining-proxy)
