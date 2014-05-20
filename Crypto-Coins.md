@@ -28,6 +28,7 @@
 
 #### Address
 * [Generating a bitcoin address](http://jackdye.co.uk/generating-a-bitcoin-address-in-c/)
+* [Bitcoin-Address-Utility](https://github.com/casascius/Bitcoin-Address-Utility)
 
 #### Script
 * [Script](https://en.bitcoin.it/wiki/Script)
