@@ -21,6 +21,8 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [MonoBitcoind](https://github.com/nrjudson/MonoBitcoind)
 * [xbt](https://github.com/williamsgary/xbt)
 * [bitcoin-wrapper](https://github.com/LarsHoldgaard/bitcoin-wrapper)
+* [libblkmaker](https://gitorious.org/bitcoin/libblkmaker/source/385f2ddd7c11532d73175009d864dc646596c554:)
+* [libblkmaker-python](https://gitorious.org/bitcoin/python-blkmaker/source/7ec191fde0cfa8d73d60a9737bec35742d16200d:)
 
 ## Miners
 * [MultiMiner](https://github.com/nwoolls/MultiMiner)
@@ -37,7 +39,4 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [p2pool](https://github.com/haze-mobicow/p2pool)
 * [proxypool](https://github.com/dogestreet/proxypool)
 * [bitpool](https://github.com/sinisterchipmunk/bitpool)
-
-## Misc
-* [libblkmaker](https://gitorious.org/bitcoin/libblkmaker/source/385f2ddd7c11532d73175009d864dc646596c554:)
-* [libblkmaker-python](https://gitorious.org/bitcoin/python-blkmaker/source/7ec191fde0cfa8d73d60a9737bec35742d16200d:)
+* [poolserver](https://github.com/Intel/poolserver)
