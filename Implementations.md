@@ -39,4 +39,5 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [p2pool](https://github.com/haze-mobicow/p2pool)
 * [proxypool](https://github.com/dogestreet/proxypool)
 * [bitpool](https://github.com/sinisterchipmunk/bitpool)
-* [poolserver](https://github.com/Intel/poolserver)
+* [pool-server](https://github.com/Intel/poolserver)
+* [stratum-proxy](https://github.com/TigerND/node-stratum-proxy)
