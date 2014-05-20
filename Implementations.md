@@ -46,3 +46,4 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [PoolServerJ](https://github.com/bypassfuture/poolserverj)
 * [stratum-mining-proxy](https://github.com/CryptoManiac/stratum-mining-proxy)
 * [stratum-proxy](https://github.com/CaptEmulation/stratum-proxy)
+* [stratum-proxy](https://github.com/Elbandi/StratumProxy)
