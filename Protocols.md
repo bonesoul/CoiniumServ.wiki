@@ -19,8 +19,10 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * [stratum mining](http://mining.bitcoin.cz/stratum-mining)
 * [stratum protocol](https://www.btcguild.com/new_protocol.php) [\[mirror\]](https://github.com/CoiniumServ/CoiniumServ/wiki/Stratum-Protocol)
 * [stratum platform](https://docs.google.com/document/d/17zHy1SUlhgtCMbypO8cHgpWH73V5iUQKk_0rWvMqSNs/edit?hl=en_US)
+* [Full example data for scrypt Stratum-client](http://bitcoin.stackexchange.com/questions/22929/full-example-data-for-scrypt-stratum-client)
+* [block headers](http://thedestitutedeveloper.blogspot.com.tr/2014/03/stratum-mining-block-headers-worked.html)
+* [mining algorithm](https://litecointalk.org/index.php?topic=13775.0)
 * [Is it possible for miners to know mining-address?](http://bitcoin.stackexchange.com/a/20547/8899)
-* [Full breakdown of stratum client communication](http://bitcoin.stackexchange.com/questions/22929/full-example-data-for-scrypt-stratum-client)
 
 ## XPT
 * No official docs.
