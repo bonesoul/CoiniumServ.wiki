@@ -9,9 +9,13 @@
 #### Structures
 * [TX](https://en.bitcoin.it/wiki/Protocol_specification#tx)
 * [BlockHeader](https://en.bitcoin.it/wiki/Protocol_specification#Block_Headers)
+* [BlockHeader - litecoin wiki](https://litecoin.info/Block_header)
+* [Block](https://en.bitcoin.it/wiki/Protocol_specification#block)
+* [Block - litecoin wiki](https://litecoin.info/Block)
 
 #### Difficulty
 * [Difficulty](https://en.bitcoin.it/wiki/Difficulty)
+* [Difficulty - litecoin wiki](https://litecoin.info/Difficulty)
 * [Understanding nbits from stratum](http://stackoverflow.com/questions/22059359/trying-to-understand-nbits-value-from-stratum-protocol)
 
 #### Coinbase Transaction
