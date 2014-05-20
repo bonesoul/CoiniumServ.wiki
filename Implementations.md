@@ -30,7 +30,11 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [SharpMiner](https://github.com/boussena/Sharp-Miner)
 * [MinimalBitcoinMiner](https://github.com/lithander/Minimal-Bitcoin-Miner)
 * [DotNetStratumMiner](https://github.com/ma261065/DotNetStratumMiner)
+* [cryptocoin_scrypt_stratum](https://github.com/borlak/cryptocoin_scrypt_stratum)
+
+### Clients
 * [stratum-client-java](https://github.com/matt1/stratum-client-java)
+* [phpbit](https://github.com/xqus/phpbit)
 
 ## Servers
 * [slush stratum mining](https://github.com/slush0/stratum-mining)
