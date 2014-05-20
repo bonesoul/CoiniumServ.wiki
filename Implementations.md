@@ -30,3 +30,6 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 ## Servers
 * [SockThing](https://github.com/fireduck64/SockThing)
 * [PoolServerJ](https://github.com/bypassfuture/poolserverj)
+
+## Misc
+* [libBlkmaker](https://gitorious.org/bitcoin/python-blkmaker/source/7ec191fde0cfa8d73d60a9737bec35742d16200d:)
