@@ -26,5 +26,8 @@
 * [Format of coinbase input scripts](http://bitcoin.stackexchange.com/questions/4990/what-is-the-format-of-coinbase-input-scripts)
 * [Decision behind that the coinbase field can have arbitrary data](http://bitcoin.stackexchange.com/questions/11275/what-was-the-design-decision-behind-that-the-coinbase-field-can-have-arbitrary-d)
 
+#### Address
+* [Generating a bitcoin address](http://jackdye.co.uk/generating-a-bitcoin-address-in-c/)
+
 #### Script
 * [Script](https://en.bitcoin.it/wiki/Script)
