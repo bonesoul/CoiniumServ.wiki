@@ -45,3 +45,4 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [SockThing](https://github.com/fireduck64/SockThing)
 * [PoolServerJ](https://github.com/bypassfuture/poolserverj)
 * [stratum-mining-proxy](https://github.com/CryptoManiac/stratum-mining-proxy)
+* [stratum-proxy](https://github.com/CaptEmulation/stratum-proxy)
