@@ -41,3 +41,4 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [bitpool](https://github.com/sinisterchipmunk/bitpool)
 * [pool-server](https://github.com/Intel/poolserver)
 * [stratum-proxy](https://github.com/TigerND/node-stratum-proxy)
+* [powerpool](https://github.com/simplecrypto/powerpool)
