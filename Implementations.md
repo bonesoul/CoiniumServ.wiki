@@ -50,6 +50,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [stratum-mining-proxy](https://github.com/CryptoManiac/stratum-mining-proxy)
 * [stratum-proxy](https://github.com/CaptEmulation/stratum-proxy)
 * [stratum-proxy](https://github.com/Elbandi/StratumProxy)
+* [stratum-transparent-proxy](https://github.com/ervwalter/stratum-transparent-proxy)
 
 ### Misc
 * [mvallet](https://github.com/vuce/MVallet)
