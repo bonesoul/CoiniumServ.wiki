@@ -29,6 +29,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [MultiMiner](https://github.com/nwoolls/MultiMiner)
 * [SharpMiner](https://github.com/boussena/Sharp-Miner)
 * [MinimalBitcoinMiner](https://github.com/lithander/Minimal-Bitcoin-Miner)
+* [DotNetStratumMiner](https://github.com/ma261065/DotNetStratumMiner)
 
 ## Servers
 * [slush stratum mining](https://github.com/slush0/stratum-mining)
