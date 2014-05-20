@@ -31,8 +31,6 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [MinimalBitcoinMiner](https://github.com/lithander/Minimal-Bitcoin-Miner)
 
 ## Servers
-* [SockThing](https://github.com/fireduck64/SockThing)
-* [PoolServerJ](https://github.com/bypassfuture/poolserverj)
 * [slush stratum mining](https://github.com/slush0/stratum-mining)
 * [crypto-expert stratum mining](https://github.com/Crypto-Expert/stratum-mining)
 * [nomp](https://github.com/zone117x/node-open-mining-portal)
@@ -43,3 +41,6 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [pool-server](https://github.com/Intel/poolserver)
 * [stratum-proxy](https://github.com/TigerND/node-stratum-proxy)
 * [powerpool](https://github.com/simplecrypto/powerpool)
+* [stratum-proxy](https://github.com/Stratehm/stratum-proxy)
+* [SockThing](https://github.com/fireduck64/SockThing)
+* [PoolServerJ](https://github.com/bypassfuture/poolserverj)
