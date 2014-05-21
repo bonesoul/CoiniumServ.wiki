@@ -5,6 +5,7 @@
 
 ## Developers
 * [Developer's Guide](/CoiniumServ/CoiniumServ/wiki/Developer's-Guide)
+* [Developement Model](/CoiniumServ/CoiniumServ/wiki/Development-Model)
 
 ## Technical
 * [Technical Documentation](/CoiniumServ/CoiniumServ/wiki/Technical-Documentation)
