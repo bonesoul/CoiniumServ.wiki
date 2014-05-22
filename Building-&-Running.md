@@ -28,7 +28,7 @@ git submodule update
 mozroots --import --ask-remove 
 mono build/.nuget/NuGet.exe restore
 xbuild build/CoiniumServ.sln
-mono CoiniumServ/CoiniumServ.exe
+mono bin/CoiniumServ.exe
 ```
 
 ##### How can I monitor the process and keep it running?
