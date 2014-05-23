@@ -1,6 +1,10 @@
 # Implementations
 Here is some reference implementations mostly which .net & c# based grouped by categories.
 
+## Algorithms
+* [scrypt-java](https://github.com/wg/scrypt)
+* [scrypt-c++](https://github.com/litecoin-project/litecoin/blob/master-0.8/src/scrypt.cpp)
+
 ## Bitcoin Clients
 * [BitcoinSharp](https://code.google.com/p/bitcoinsharp/) [\[mirror\]](https://github.com/CoiniumServ/BitcoinSharp)
 * [BitSharp](https://github.com/pmlyon/BitSharp)
@@ -55,7 +59,7 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [Pool Dance] (https://github.com/elima/pool-dance/)
 * [Eloipool] (https://github.com/give-me-coins/eloipool-scrypt)
 
-### Proxy
+## Proxy
 * [stratum-proxy](https://github.com/TigerND/node-stratum-proxy)
 * [stratum-proxy](https://github.com/Stratehm/stratum-proxy)
 * [stratum-mining-proxy](https://github.com/CryptoManiac/stratum-mining-proxy)
@@ -64,5 +68,5 @@ Here is some reference implementations mostly which .net & c# based grouped by c
 * [stratum-transparent-proxy](https://github.com/ervwalter/stratum-transparent-proxy)
 * [stratum-proxy](https://github.com/Stratehm/stratum-proxy)
 
-### Misc
+## Misc
 * [mvallet](https://github.com/vuce/MVallet)
