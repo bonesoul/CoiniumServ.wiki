@@ -618,23 +618,100 @@
 }
 ```
 
+# Stratum Connection
 ```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
+{
+    "id": 0,
+    "method": "mining.subscribe",
+    "params": [
+        "cgminer/3.7.2"
+    ]
+}
+{
+    "id": 0,
+    "result": [
+        [
+            [
+                "mining.set_difficulty",
+                "deadbeefcafebabe0100000000000000"
+            ],
+            [
+                "mining.notify",
+                "deadbeefcafebabe0100000000000000"
+            ]
+        ],
+        "38000000",
+        4
+    ],
+    "error": null
+}
+{
+    "id": 1,
+    "method": "mining.authorize",
+    "params": [
+        "mn4jUMneEBjZuDPEdFuj6BmFPmehmrT2Zc",
+        "x"
+    ]
+}
+{
+    "id": null,
+    "method": "mining.set_difficulty",
+    "params": [
+        32
+    ]
+}
+{
+    "id": null,
+    "method": "mining.notify",
+    "params": [
+        "1",
+        "71d2a9333cd740dba6e501bc554ded3b09cce51f35d243935c3318508b39c002",
+        "01000000010000000000000000000000000000000000000000000000000000000000000000ffffffff2703a95204062f503253482f048a66845308",
+        "0d2f6e6f64655374726174756d2f000000000238840c27010000001976a914329035234168b8da5af106ceb20560401236849888ac68f4fa02000000001976a9147d576fbfca48b899dc750167dd2a2a6572fff49588ac00000000",
+        [
+            "fd2da6e3b60bf4b2e7426f3dd066c856132067d5722df8a2f25764b3e3534a8c"
+        ],
+        "00000002",
+        "1d7b5889",
+        "5384668b",
+        true
+    ]
+}
+{
+    "id": 1,
+    "result": true,
+    "error": null
+}
+{
+    "params": [
+        "mn4jUMneEBjZuDPEdFuj6BmFPmehmrT2Zc",
+        "1",
+        "00000000",
+        "5384668b",
+        "2d230500"
+    ],
+    "id": 2,
+    "method": "mining.submit"
+}
+{
+    "id": 2,
+    "result": true,
+    "error": null
+}
+{
+    "params": [
+        "mn4jUMneEBjZuDPEdFuj6BmFPmehmrT2Zc",
+        "1",
+        "04000000",
+        "5384668b",
+        "35090600"
+    ],
+    "id": 3,
+    "method": "mining.submit"
+}
+{
+    "id": 3,
+    "result": true,
+    "error": null
+}
 ```
