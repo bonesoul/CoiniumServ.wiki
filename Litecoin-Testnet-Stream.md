@@ -294,7 +294,85 @@
 ```
 
 ```
+[ { "id" : 1401185930424,
+    "method" : "validateaddress",
+    "params" : [ "mk8JqN1kNWju8o3DXEijiJyn7iqkwktAWq" ]
+  },
+  { "id" : 1401185930426,
+    "method" : "getdifficulty",
+    "params" : [  ]
+  },
+  { "id" : 1401185930427,
+    "method" : "getinfo",
+    "params" : [  ]
+  },
+  { "id" : 1401185930430,
+    "method" : "getmininginfo",
+    "params" : [  ]
+  },
+  { "id" : 1401185930428,
+    "method" : "submitblock",
+    "params" : [  ]
+  }
+]
+[ { "error" : null,
+    "id" : 1401185930424,
+    "result" : { "account" : "nomp-wallet",
+        "address" : "mk8JqN1kNWju8o3DXEijiJyn7iqkwktAWq",
+        "iscompressed" : true,
+        "ismine" : true,
+        "isscript" : false,
+        "isvalid" : true,
+        "pubkey" : "0233638afa905e549afb53febc4aeb23dee9e906a38de894f0352c1e322a94c460"
+      }
+  },
+  { "error" : null,
+    "id" : 1401185930426,
+    "result" : 0.00024414
+  },
+  { "error" : null,
+    "id" : 1401185930427,
+    "result" : { "balance" : 7599.9719999999998,
+        "blocks" : 283304,
+        "connections" : 8,
+        "difficulty" : 0.00024414,
+        "errors" : "",
+        "keypoololdest" : 1394110386,
+        "keypoolsize" : 101,
+        "mininput" : 1.0000000000000001e-05,
+        "paytxfee" : 0.0,
+        "protocolversion" : 70002,
+        "proxy" : "",
+        "testnet" : true,
+        "timeoffset" : 1,
+        "version" : 80602,
+        "walletversion" : 60000
+      }
+  },
+  { "error" : null,
+    "id" : 1401185930430,
+    "result" : { "blocks" : 283304,
+        "currentblocksize" : 1853,
+        "currentblocktx" : 1,
+        "difficulty" : 0.00024414,
+        "errors" : "",
+        "generate" : false,
+        "genproclimit" : -1,
+        "hashespersec" : 0,
+        "networkhashps" : 88078,
+        "pooledtx" : 1,
+        "testnet" : true
+      }
+  },
+  { "error" : { "code" : -1,
+        "message" : "submitblock <hex data> [optional-params-obj]\n[optional-params-obj] parameter is currently ignored.\nAttempts to submit new block to network.\nSee https://en.bitcoin.it/wiki/BIP_0022 for full specification."
+      },
+    "id" : 1401185930428,
+    "result" : null
+  }
+]
 ```
+
 ```
 ```
 ```
