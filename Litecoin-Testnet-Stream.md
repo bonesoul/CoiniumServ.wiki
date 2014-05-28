@@ -1,3 +1,4 @@
+## Daemon communication
 ```
 { "id" : 1401185930112,
   "method" : "validateaddress",
