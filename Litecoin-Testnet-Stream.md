@@ -609,5 +609,131 @@
 
 ## Stratum communication
 ```
-
+{
+    "id": 0,
+    "method": "mining.subscribe",
+    "params": [
+        "cgminer/3.7.2"
+    ]
+}
+{
+    "id": 0,
+    "result": [
+        [
+            [
+                "mining.set_difficulty",
+                "deadbeefcafebabe0100000000000000"
+            ],
+            [
+                "mining.notify",
+                "deadbeefcafebabe0100000000000000"
+            ]
+        ],
+        "68000000",
+        4
+    ],
+    "error": null
+}
+{
+    "id": 1,
+    "method": "mining.authorize",
+    "params": [
+        "mn4jUMneEBjZuDPEdFuj6BmFPmehmrT2Zc",
+        "x"
+    ]
+}
+{
+    "id": null,
+    "method": "mining.set_difficulty",
+    "params": [
+        32
+    ]
+}
+{
+    "id": null,
+    "method": "mining.notify",
+    "params": [
+        "1",
+        "4ba8cddecb7a291fae3ea0b21445ac4dea6000fef7de9067c0f6f0c4628f9771",
+        "01000000010000000000000000000000000000000000000000000000000000000000000000ffffffff27034b5404062f503253482f0468c6855308",
+        "0d2f6e6f64655374726174756d2f000000000280010b27010000001976a914329035234168b8da5af106ceb20560401236849888ac80f0fa02000000001976a9147d576fbfca48b899dc750167dd2a2a6572fff49588ac00000000",
+        [
+            "3717f3f777089bf50379d2ac98eecd37bdad67801298076f38161b9ede7f500d",
+            "f27c9d2e711aa9312c17ba642ef88f19f5f36be5414e9aa5b25d503f3eac83ed"
+        ],
+        "00000002",
+        "1d7b5889",
+        "5385c669",
+        true
+    ]
+}
+{
+    "id": 1,
+    "result": true,
+    "error": null
+}
+{
+    "params": [
+        "mn4jUMneEBjZuDPEdFuj6BmFPmehmrT2Zc",
+        "1",
+        "00000000",
+        "5385c669",
+        "d3560b00"
+    ],
+    "id": 2,
+    "method": "mining.submit"
+}
+{
+    "id": 2,
+    "result": true,
+    "error": null
+}
+{
+    "params": [
+        "mn4jUMneEBjZuDPEdFuj6BmFPmehmrT2Zc",
+        "1",
+        "04000000",
+        "5385c669",
+        "1fe30b00"
+    ],
+    "id": 3,
+    "method": "mining.submit"
+}
+{
+    "id": 3,
+    "result": true,
+    "error": null
+}
+{
+    "params": [
+        "mn4jUMneEBjZuDPEdFuj6BmFPmehmrT2Zc",
+        "1",
+        "04000000",
+        "5385c669",
+        "2d491400"
+    ],
+    "id": 4,
+    "method": "mining.submit"
+}
+{
+    "id": 4,
+    "result": true,
+    "error": null
+}
+{
+    "params": [
+        "mn4jUMneEBjZuDPEdFuj6BmFPmehmrT2Zc",
+        "1",
+        "04000000",
+        "5385c669",
+        "757e2300"
+    ],
+    "id": 5,
+    "method": "mining.submit"
+}
+{
+    "id": 5,
+    "result": true,
+    "error": null
+}
 ```
