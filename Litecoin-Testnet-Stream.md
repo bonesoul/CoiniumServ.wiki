@@ -1,4 +1,31 @@
 ```
+{ "id" : 1401185930112,
+  "method" : "validateaddress",
+  "params" : [ "mk8JqN1kNWju8o3DXEijiJyn7iqkwktAWq" ]
+}
+{ "error" : null,
+  "id" : 1401185930112,
+  "result" : { "account" : "nomp-wallet",
+      "address" : "mk8JqN1kNWju8o3DXEijiJyn7iqkwktAWq",
+      "iscompressed" : true,
+      "ismine" : true,
+      "isscript" : false,
+      "isvalid" : true,
+      "pubkey" : "0233638afa905e549afb53febc4aeb23dee9e906a38de894f0352c1e322a94c460"
+    }
+}
+```
+
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
 ```
 ```
 ```
