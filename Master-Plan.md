@@ -27,6 +27,10 @@ Right now, CoiniumServ supports these frameworks and our continous integration s
 * Mono 3.x  - covered by [travis](https://travis-ci.org/CoiniumServ/CoiniumServ) with MacOS builds
 * dotNet 4.x & 4.5.x - covered by [appveyor](https://ci.appveyor.com/project/raistlinthewiz/coiniumserv) with Windows 2012 builds
 
+##### Test Driven Development
+
+The project follows [Test Driven Development](http://en.wikipedia.org/wiki/Test-driven_development) in which we have implement extensive tests for all the functionality and never merge in code that breaks tests and stuff. Yet again, when a new functionality is introduced we also expect proper tests to be implement.
+
 ##### Layered Architecture
 
 CoiniumServ uses a layered architecture with multiple layers of functionality that you can replace / use.
