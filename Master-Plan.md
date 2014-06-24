@@ -18,9 +18,9 @@ Although python and javascript (node.js) are great choices, we feel they are a b
 
 CoiniumServ is built from ground up with the idea of supporting both DotNet and Mono frameworks. Basically you can run CoiniumServ over any platform that has Mono or dotNet support; Windows, Linux, MacOS and so on.
 
-###### LINQ usage
+###### Wide coverage
 
-We want CoiniumServ to support as many possible platform as possible, so just in order to be able to target Mono 2.8, we strictly don't use LINQ. Even more as LINQ adds another layer of computing, this decision has performance-wise outcomes too.
+We want CoiniumServ to support as many possible platform as possible;
 
 Right now, CoiniumServ supports these frameworks and our continous integration systems covers these;
 * Mono 2.8 - covered by [travis](https://travis-ci.org/CoiniumServ/CoiniumServ) with MacOS builds
