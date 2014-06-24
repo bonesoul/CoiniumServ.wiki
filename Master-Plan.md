@@ -27,7 +27,7 @@ We want CoiniumServ to support as many possible platform as possible and support
 
 ##### Test Driven Development
 
-The project follows [Test Driven Development](http://en.wikipedia.org/wiki/Test-driven_development) in which we have implement extensive tests for all the functionality and never merge in code that breaks tests and stuff. Yet again, when a new functionality is introduced we also expect proper tests to be implement.
+The project follows [Test Driven Development](http://en.wikipedia.org/wiki/Test-driven_development) in which we have implemented extensive tests for all important functionality and never merge in code that breaks tests and stuff. Yet again, when a new functionality is introduced we also expect proper tests to be implemented within the PR.
 
 ##### Layered Architecture
 
