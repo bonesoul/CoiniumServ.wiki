@@ -25,16 +25,6 @@ git clone https://github.com/CoiniumServ/CoiniumServ.git
 cd CoiniumServ
 git submodule init
 git submodule update
-mozroots --import --ask-remove 
-mono build/.nuget/NuGet.exe restore
-xbuild build/CoiniumServ.sln
-mono bin/Debug/CoiniumServ.exe
-```
-
-or you can alternatively use;
-```
-git submodule init
-git submodule update
 cd build
 ./build-mono.sh 
 cd ..
