@@ -31,6 +31,17 @@ xbuild build/CoiniumServ.sln
 mono bin/Debug/CoiniumServ.exe
 ```
 
+or you can alternatively use;
+```
+git submodule init
+git submodule update
+cd build
+./build-mono.sh 
+cd ..
+cd /bin/Debug
+./CoiniumServ.exe
+```
+
 ##### How can I monitor the process and keep it running?
 
 You can use [supervisor](http://supervisord.org/) for that.
