@@ -17,10 +17,16 @@ You can build and run CoiniumServ with [mono](http://www.go-mono.com).
 
 #### Ubutu
 
-To get using CoiniumServ under Ubuntu, follow these steps;
+You can simply use our ubuntu installer script;
 
 ```
-sudo apt-get install mono-complete
+wget -O - https://github.com/CoiniumServ/CoiniumServ/tree/develop/assets/installer/ubuntu.sh | bash
+```
+
+Alternatively you can  follow these steps manually;
+
+```
+sudo apt-get install git-core mono-complete
 git clone https://github.com/CoiniumServ/CoiniumServ.git
 cd CoiniumServ
 git submodule init
@@ -28,7 +34,7 @@ git submodule update
 cd build
 ./build-mono.sh 
 cd ..
-cd /bin/Debug
+cd /bin/Release
 ./CoiniumServ.exe
 ```
 
