@@ -1,11 +1,11 @@
-## General
-* [Master Plan](/CoiniumServ/CoiniumServ/wiki/Master-Plan)
+## General & usage guides
+* [Getting Started](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
-* [Building & Running](https://github.com/CoiniumServ/CoiniumServ/wiki/Building-&-Running)
+* [Master Plan](/CoiniumServ/CoiniumServ/wiki/Master-Plan)
 
-## Developers
+## Guides for developers
 * [Developer's Guide](/CoiniumServ/CoiniumServ/wiki/Developer's-Guide)
 * [Developement Model](/CoiniumServ/CoiniumServ/wiki/Development-Model)
 
-## Technical
+## List of technical documentation
 * [Technical Documentation](/CoiniumServ/CoiniumServ/wiki/Technical-Documentation)
