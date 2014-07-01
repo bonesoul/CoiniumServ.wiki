@@ -5,11 +5,11 @@ This document covers the instructions for building CoiniumServ.
 You'll need a C# compiler. Use either [Microsoft Visual Studio](http://www.microsoft.com/visualstudio/en-us/products), [Mono](http://www.go-mono.com/) or [MonoDevelop](http://monodevelop.com/Download). If you can't figure it out with that, we're not likely to help unless it's an error in the build files.
 
 ### Windows
-Install Visual Studio 2012 or over
-Open SLN File in Visual Studio
-Run Publishing Wizard and choose Output Directory
-Once completed close Visual Studio and CD to the Output Directory
-Run CoiniumServ 
+* Install Visual Studio.
+* Open [build/CoiniumServ.sln]() in Visual Studio.
+* Build the project using menu; ~ Build / Build Solution (F6).
+* Run the project using menu; ~ Debug / Start Without Debugging (F5).
+* You can find the CoiniumServ executable in bin/.
 
 ### Linux
 
