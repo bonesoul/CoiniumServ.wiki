@@ -14,7 +14,7 @@ cd build
 ./build-mono.sh 
 ```
 
-###### Ubuntu 14.04
+###### Ubuntu 14.04 (Trusty Tahr)
 
 You can simply use our ubuntu installer script;
 
@@ -28,7 +28,7 @@ You have to install mono 3.x series first by following the instructions over;
 * https://launchpad.net/~directhex/+archive/monoxide
 * http://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt
 
-####### 12.04 Precise
+####### Ubuntu 12.04 (Precise)
 
 Add repository to /etc/apt/sources.list
 ```
