@@ -1,5 +1,7 @@
 #### Ubutu
 
+You at least need mono 3.x series to be able to build & run CoiniumServ.
+
 ###### Build process
 
 ```
