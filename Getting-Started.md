@@ -48,4 +48,4 @@ You can use [supervisor](http://supervisord.org/) for that.
 You have to fix [your](http://stackoverflow.com/questions/15181888/nuget-on-linux-error-getting-response-stream/16589218#16589218) [certificates](http://stackoverflow.com/questions/10781279/c-sharp-the-authentication-or-decryption-has-failed-error-while-using-twitt/11451213#11451213).
 
 ###### Nuget: “Could not load type ‘NuGet.Commands.ProjectFactory’ from assembly ‘NuGet, Version=2.0.30619.9000, Culture=neutral, PublicKeyToken=null’.”
-Check [this](http://monomvc.wordpress.com/2012/03/06/nuget-on-mono/#comment-43) and [this](https://nuget.codeplex.com/workitem/1271) for solution.
+Check [this](https://github.com/CoiniumServ/CoiniumServ/issues/211) and [this](https://github.com/CoiniumServ/CoiniumServ/issues/32) for solution.
