@@ -22,4 +22,5 @@ You can simply use our ubuntu installer script;
 wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installer/ubuntu.sh | bash
 ```
 
-Alternatively you can  follow these steps manually;
+###### Other Ubuntu versions (12.x, 13.x series)
+
