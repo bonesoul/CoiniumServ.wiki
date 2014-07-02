@@ -22,5 +22,9 @@ You can simply use our ubuntu installer script;
 wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installer/ubuntu.sh | bash
 ```
 
-###### Other Ubuntu versions (12.x, 13.x series)
+###### Other Ubuntu versions
+
+You have to install mono 3.x series first by following the instructions over;
+* https://launchpad.net/~directhex/+archive/monoxide
+* http://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt
 
