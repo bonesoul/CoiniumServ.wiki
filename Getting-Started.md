@@ -20,7 +20,7 @@ You can build and run CoiniumServ with [mono](http://www.go-mono.com).
 You can simply use our ubuntu installer script;
 
 ```
-wget -O - https://github.com/CoiniumServ/CoiniumServ/tree/develop/assets/installer/ubuntu.sh | bash
+wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installer/ubuntu.sh | bash
 ```
 
 Alternatively you can  follow these steps manually;
