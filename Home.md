@@ -1,5 +1,6 @@
 ## General & usage guides
 * [Getting Started](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started)
+  * [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started-Ubuntu)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
 * [Master Plan](/CoiniumServ/CoiniumServ/wiki/Master-Plan)
 
