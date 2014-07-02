@@ -1,0 +1,22 @@
+#### Ubutu
+
+You can simply use our ubuntu installer script;
+
+```
+wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installer/ubuntu.sh | bash
+```
+
+Alternatively you can  follow these steps manually;
+
+```
+sudo apt-get install git-core mono-complete
+git clone https://github.com/CoiniumServ/CoiniumServ.git
+cd CoiniumServ
+git submodule init
+git submodule update
+cd build
+./build-mono.sh 
+cd ..
+cd /bin/Release
+./CoiniumServ.exe
+```
