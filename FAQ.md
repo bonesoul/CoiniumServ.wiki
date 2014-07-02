@@ -30,7 +30,7 @@ Try to start something on your own by hacking around or talk to the people on IR
 
 ###### Okay, what needs to be done next?
 
-At the time we don't have any specific to-do lists - we're just hacking around to get in-game. Best to just start on the [Issues page](/CoiniumServ/CoiniumServ/issues) and try to fix stuff.
+At the time we don't have any specific to-do lists. Best to just start on the [Issues page](/CoiniumServ/CoiniumServ/issues) and try to fix stuff.
 
 ###### I've found a bug / some feature is not working
 
