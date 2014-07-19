@@ -37,7 +37,7 @@ deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu saucy main
 Then follow the steps
 ```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh  | bash
+wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
 ```
 
 ####### Ubuntu 13.04 (Raring)
@@ -51,7 +51,7 @@ deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu raring main
 Then follow the steps
 ```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installer/ubuntu.sh | bash
+wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
 ```
 
 ####### Ubuntu 12.04 (Precise)
@@ -65,7 +65,7 @@ deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu precise main
 Then follow the steps
 ```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installer/ubuntu.sh | bash
+wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
 ```
 
 ####### Ubuntu 10.04 (Lucid)
@@ -79,5 +79,5 @@ deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu lucid main
 Then follow the steps
 ```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installer/ubuntu.sh | bash
+wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
 ```
