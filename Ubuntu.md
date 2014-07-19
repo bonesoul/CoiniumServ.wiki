@@ -37,7 +37,7 @@ deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu saucy main
 Then follow the steps
 ```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installers/ubuntu.sh | bash
+wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh  | bash
 ```
 
 ####### Ubuntu 13.04 (Raring)
