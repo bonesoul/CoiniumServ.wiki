@@ -1,7 +1,7 @@
 #### Guides
 * Getting Started
   * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
-  * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux) ([Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu))
+  * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux) - [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu)
   * [MacOS](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-MacOS)
 * [Configuration](/CoiniumServ/CoiniumServ/wiki/Configuration)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
