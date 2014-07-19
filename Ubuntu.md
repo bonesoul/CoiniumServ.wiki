@@ -17,7 +17,7 @@ cd build
 You can simply use our ubuntu installer script;
 
 ```bash
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/assets/installer/ubuntu.sh | bash
+wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installer/ubuntu.sh | bash
 ```
 
 ###### Other Ubuntu versions
