@@ -1,8 +1,8 @@
 ## General & usage guides
-* Getting Started
-  * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Windows)
-  * [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Ubuntu)
-  * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Linux)
+* [Getting Started](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started)
+  * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
+  * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux)
+  * [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
 * [Master Plan](/CoiniumServ/CoiniumServ/wiki/Master-Plan)
 
