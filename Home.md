@@ -1,5 +1,5 @@
 ## General & usage guides
-* [Getting Started](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started)
+* Getting Started
   * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Windows)
   * [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Ubuntu)
   * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Linux)
