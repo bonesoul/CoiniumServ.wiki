@@ -16,7 +16,7 @@ Although python and javascript (node.js) are great choices, we feel they are a b
 
 ##### The framework - Mono vs dotNet
 
-CoiniumServ is built from ground up with the idea of supporting both DotNet and Mono frameworks. Basically you can run CoiniumServ over any platform that has Mono or dotNet support; Windows, Linux, MacOS and so on.
+CoiniumServ is built from ground up with the idea of supporting both .Net and Mono frameworks. Basically you can run CoiniumServ over any platform that has .Net or Mono support; Windows, Linux, MacOS and so on.
 
 ##### Wide platform coverage
 
