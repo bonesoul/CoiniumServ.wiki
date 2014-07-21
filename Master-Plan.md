@@ -21,9 +21,8 @@ CoiniumServ is built from ground up with the idea of supporting both .Net and Mo
 ##### Wide platform coverage
 
 We want CoiniumServ to support as many possible platform as possible and supports these frameworks;
-* Mono 2.8 - covered by [travis](https://travis-ci.org/CoiniumServ/CoiniumServ) with MacOS builds
 * Mono 3.x  - covered by [travis](https://travis-ci.org/CoiniumServ/CoiniumServ) with MacOS builds
-* dotNet 4.x & 4.5.x - covered by [appveyor](https://ci.appveyor.com/project/raistlinthewiz/coiniumserv) with Windows 2012 builds
+* .Net 4.5.x - covered by [appveyor](https://ci.appveyor.com/project/raistlinthewiz/coiniumserv) with Windows 2012 builds
 
 ##### Test Driven Development
 
