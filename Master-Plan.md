@@ -10,7 +10,7 @@ Though for us today Bitcoin is just like the Internet in 1996, so we expect a hu
 
 [![Internet vs Bitcoin](http://img.youtube.com/vi/s0luLPVHkO4/hqdefault.jpg)](http://www.youtube.com/watch?v=s0luLPVHkO4)
 
-##### The language choice - C\# 
+##### The language choice
 
 Although python and javascript (node.js) are great choices, we feel they are a bit hacky and instead decided to go for a more conservative and dictative language - C#. With the [Rosyln](http://roslyn.codeplex.com/) and [.net native](http://blogs.msdn.com/b/dotnet/archive/2014/04/02/announcing-net-native-preview.aspx) on the horizon, we think C# has great potential that we can use within the project.
 
