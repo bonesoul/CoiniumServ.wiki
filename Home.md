@@ -2,6 +2,7 @@
 * [Getting Started](/CoiniumServ/CoiniumServ/wiki/Getting-Started)
 * [Configuration](/CoiniumServ/CoiniumServ/wiki/Configuration)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
+* [Donation](/CoiniumServ/CoiniumServ/wiki/Donation)
 
 #### Misc
 * [Master Plan](/CoiniumServ/CoiniumServ/wiki/Master-Plan)
