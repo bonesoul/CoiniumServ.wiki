@@ -3,7 +3,7 @@
 * [Configuration](/CoiniumServ/CoiniumServ/wiki/Configuration)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
 * [Donation](/CoiniumServ/CoiniumServ/wiki/Donation)
-* [How to ask / report bugs?](/CoiniumServ/CoiniumServ/wiki/How-to-ask-&-report-bugs%3F)
+* [How to ask & report bugs?](/CoiniumServ/CoiniumServ/wiki/How-to-ask-&-report-bugs%3F)
 
 #### Misc
 * [Master Plan](/CoiniumServ/CoiniumServ/wiki/Master-Plan)
