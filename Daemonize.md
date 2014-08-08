@@ -16,3 +16,26 @@ autostart=true
 autorestart=true
 ```
 
+Run supervisorctl;
+
+```
+supervisorctl
+```
+
+Make it reload the new configuration files;
+
+```
+reread
+```
+
+Let it run CoiniumServ process;
+
+```
+update
+```
+
+You can check the status of the process with;
+
+```
+status
+```
