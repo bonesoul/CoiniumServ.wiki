@@ -11,5 +11,10 @@ sudo apt-get install supervisor
 
 Given that CoiniumServ exists in; `/home/user/CoiniumServ/bin/Release`, we have to create a new config file for CoiniumServ - `/etc/supervisor/conf.d/coiniumserv.conf`
 
-
+```
+[program:coiniumserv]
+command=/home/user/CoiniumServ/bin/Release/CoiniumServ.exe
+autostart=true
+autorestart=true
+```
 
