@@ -9,9 +9,7 @@ First install it with;
 sudo apt-get install supervisor
 ```
 
-Given that CoiniumServ exists in; `/home/user/CoiniumServ/bin/Release`
-
-We have to create a new config file for CoiniumServ - /etc/supervisor/conf.d/coiniumserv.conf
+Given that CoiniumServ exists in; `/home/user/CoiniumServ/bin/Release`, we have to create a new config file for CoiniumServ - `/etc/supervisor/conf.d/coiniumserv.conf`
 
 
 
