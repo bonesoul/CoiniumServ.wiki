@@ -1,3 +1,17 @@
 #### How to monitor the CoiniumServ process and keet it running
 
-Linux
+##### Linux
+
+For Linux, you can use [supervisor](http://supervisord.org/) to monitor CoiniumServ.
+
+First install it with;
+```
+sudo apt-get install supervisor
+```
+
+Given that CoiniumServ exists in; 
+`/home/user/CoiniumServ/bin/Release`
+Create a new config file for CoiniumServ - /etc/supervisor/conf.d/coiniumserv.conf
+
+
+
