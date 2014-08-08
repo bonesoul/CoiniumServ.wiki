@@ -2,7 +2,7 @@
 
 ##### How can I monitor the process and keep it running?
 
-Check our [daemonize](/daemonize) guide for that.
+Check our [daemonize](/CoiniumServ/CoiniumServ/wiki/daemonize) guide for that.
 
 ### Errors
 
