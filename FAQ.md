@@ -2,7 +2,7 @@
 
 ###### How can I monitor the process and keep it running?
 
-You can use [supervisor](http://supervisord.org/) for that.
+Check our [daemonize](/daemonize) guide for that.
 
 ### Errors
 
