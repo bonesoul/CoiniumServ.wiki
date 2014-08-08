@@ -1,6 +1,6 @@
 ### Misc
 
-###### How can I monitor the process and keep it running?
+##### How can I monitor the process and keep it running?
 
 Check our [daemonize](/daemonize) guide for that.
 
