@@ -12,7 +12,7 @@ This guide will help you get through configuring CoiniumServ server and getting 
 
 Once you got the project compiled, you have to first arrange configuration files. 
 
-##### Locating configuration files
+## Locating configuration files
 
 Let's assume that you have downloaded CoiniumServ to 
 ```shell
@@ -26,7 +26,7 @@ Your config files will exist in one of the following locations based on the mode
 
 ![](http://i.imgur.com/mHcyNiQ.png)
 
-##### Global configuration
+## Global configuration
 
 First we have copy config-example.json as config.json
 
