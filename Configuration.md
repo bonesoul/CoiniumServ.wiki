@@ -162,7 +162,7 @@ make -f makefile.unix USE_UPNP=0
 strip litecoind
 ```
 
-Create configuration file for the coin (litecoin.conf);
+Create configuration file for the coin (litecoin.conf) in coin's data folder;
 
 ```shell
 daemon=1
@@ -170,3 +170,5 @@ rpcuser=user
 rpcpassword=password
 rpcport=9334
 ```
+
+Run the coin daemon & let it sync with network. For more information check this [guide](https://en.bitcoin.it/wiki/Running_bitcoind).
