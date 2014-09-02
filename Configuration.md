@@ -24,8 +24,6 @@ Your config files will exist in one of the following locations based on the mode
 /home/user/CoiniumServ/bin/Release/config
 ```
 
-Note: CoiniumServ uses json-based configuration files which you have to make sure that can be validated as json.
-
 ![](http://i.imgur.com/mHcyNiQ.png)
 
 ## Global configuration
@@ -344,4 +342,4 @@ If your configuration files are all okay, the CoiniumServ should be running and 
 
 ##### Troubleshooting
 
-In case of any problems & errors, first make sure that your json configuration files are valid. If you still can't fix the problem, you can get support by methods listed [here](https://github.com/CoiniumServ/CoiniumServ#support).
+In case of any problems & errors, first make sure that your json configuration files are [valid](http://jsonlint.com/). If you still can't fix the problem, you can get support by methods listed [here](https://github.com/CoiniumServ/CoiniumServ#support).
