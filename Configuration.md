@@ -27,3 +27,10 @@ Your config files will exist in one of the following locations based on the mode
 ![](http://i.imgur.com/mHcyNiQ.png)
 
 ##### Global configuration
+
+First we have copy config-example.json as config.json
+
+```shell
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+cp config-example.json config.json
+```shell
