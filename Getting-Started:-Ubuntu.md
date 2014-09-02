@@ -9,7 +9,7 @@ cd CoiniumServ
 git submodule init
 git submodule update
 cd build
-./build-mono.sh 
+./build-mono-debug.sh 
 ```
 
 ###### Ubuntu 14.04 (Trusty Tahr)
