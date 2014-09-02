@@ -344,4 +344,4 @@ If your configuration files are all okay, the CoiniumServ should be running and 
 
 ##### Troubleshooting
 
-In case of any problems & errors, first make sure that your json configuration files are valid. If you still can't fix the problem, you can get support by methods listed [https://github.com/CoiniumServ/CoiniumServ#support](here).
+In case of any problems & errors, first make sure that your json configuration files are valid. If you still can't fix the problem, you can get support by methods listed [here](https://github.com/CoiniumServ/CoiniumServ#support).
