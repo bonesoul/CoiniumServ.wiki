@@ -23,3 +23,7 @@ Your config files will exist in one of the following locations based on the mode
 /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
 /home/bonesoul/Desktop/CoiniumServ/bin/Release/config
 ```
+
+![](http://i.imgur.com/mHcyNiQ.png)
+
+##### Global configuration
