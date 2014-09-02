@@ -16,12 +16,12 @@ Once you got the project compiled, you have to first arrange configuration files
 
 Let's assume that you have downloaded CoiniumServ to 
 ```shell
-/home/bonesoul/Desktop/CoiniumServ
+/home/user/Desktop/CoiniumServ
 ```
 Your config files will exist in one of the following locations based on the mode you compiled the project;
 ```shell
-/home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
-/home/bonesoul/Desktop/CoiniumServ/bin/Release/config
+/home/user/Desktop/CoiniumServ/bin/Debug/config
+/home/user/Desktop/CoiniumServ/bin/Release/config
 ```
 
 ![](http://i.imgur.com/mHcyNiQ.png)
@@ -46,7 +46,7 @@ As configuration files host their own documentation for all sections & parameter
 As CoiniumServ can host multiple pools together, you have to also create per-pool configuration files. You need to create per-pool configuration files in;
 
 ```shell
-/home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
+/home/user/Desktop/CoiniumServ/bin/Debug/config/pools
 ```
 
 By default, you'll see the following per-pool example files;
