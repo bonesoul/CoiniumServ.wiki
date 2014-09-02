@@ -15,11 +15,11 @@ Once you got the project compiled, you have to first arrange configuration files
 ##### Locating configuration files
 
 Let's assume that you have downloaded CoiniumServ to 
-```
+```shell
 /home/bonesoul/Desktop/CoiniumServ
 ```
 Your config files will exist in one of the following locations based on the mode you compiled the project;
-```
+```shell
 /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
 /home/bonesoul/Desktop/CoiniumServ/bin/Release/config
 ```
