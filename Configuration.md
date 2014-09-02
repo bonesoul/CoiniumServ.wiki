@@ -15,5 +15,5 @@ Once you got the project compiled, you have to first arrange configuration files
 ##### Locating configuration files
 
 Let's assume that you have downloaded CoiniumServ to 
-`/home/bonesoul/Desktop/CoiniumServ `
-and compiled the project with [build-mono-release.sh (https://github.com/CoiniumServ/CoiniumServ/blob/develop/build/extra/build-mono-release.sh) helper script.
+```/home/bonesoul/Desktop/CoiniumServ```
+and compiled the project with [build-mono-release.sh](https://github.com/CoiniumServ/CoiniumServ/blob/develop/build/extra/build-mono-release.sh) helper script.
