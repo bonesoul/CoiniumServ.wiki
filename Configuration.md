@@ -172,11 +172,9 @@ rpcport=9334
 ```
 
 By default it should be in these locations;
-```shell
-Windows, appdata/roaming/Litecoin/litecoin.conf
-Linux, ~/.litecoin/litecoin.conf
-MacOS, ~/Library/Application Support/Litecoin/litecoin.conf
-```shell
+* Windows, appdata/roaming/Litecoin/litecoin.conf
+* Linux, ~/.litecoin/litecoin.conf
+* MacOS, ~/Library/Application Support/Litecoin/litecoin.conf
 
 Run the coin daemon & let it sync with network. For more information check this [guide](https://en.bitcoin.it/wiki/Running_bitcoind).
 
