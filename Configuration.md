@@ -198,3 +198,13 @@ Here is the example [litecoin.json](https://github.com/CoiniumServ/CoiniumServ/b
     "peerMagicTestnet": "fcc1b7dc"
 }
 ```
+
+##### Create per-pool configuration file
+
+Create litecoin.json and edit required parameters;
+
+```shell
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
+cp example.json litecoin.json
+```
+
