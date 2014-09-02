@@ -43,4 +43,8 @@ As configuration files host their own documentation for all sections & parameter
 
 ## Per-pool configuration
 
-As CoiniumServ can host multiple pools together, you have to also create per-pool configuration files. You need to create per-pool configuration files in
+As CoiniumServ can host multiple pools together, you have to also create per-pool configuration files. You need to create per-pool configuration files in;
+
+```shell
+/home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
+```
