@@ -345,3 +345,7 @@ If your configuration files are all okay, the CoiniumServ should be running and 
 ##### Troubleshooting
 
 In case of any problems & errors, first make sure that your json configuration files are [valid](http://jsonlint.com/). If you still can't fix the problem, you can get support by methods listed [here](https://github.com/CoiniumServ/CoiniumServ#support).
+
+##### Donation
+
+You are more then welcome to help the project by [https://github.com/CoiniumServ/CoiniumServ/wiki/Donation](donating). 
