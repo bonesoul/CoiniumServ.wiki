@@ -168,7 +168,7 @@ Create configuration file for the coin (litecoin.conf) in coin's data folder;
 daemon=1
 rpcuser=user
 rpcpassword=password
-rpcport=9334
+rpcport=9333
 ```
 
 By default it should be in these locations;
@@ -210,8 +210,21 @@ cp example.json litecoin.json
 
 ###### Coin section
 
-Coin section should point to our coin configuration file.
+Coin section should point to our coin configuration file;
 
-```json
+```javascript
 "coin": "litecoin.json",
+```
+
+###### Daemon section
+
+Configure daemon rpc connection settings;
+
+```javascript
+"daemon": {
+		"host": "127.0.0.1",
+		"port": 9333,
+		"username": "user",
+		"password": "password"
+	},
 ```
