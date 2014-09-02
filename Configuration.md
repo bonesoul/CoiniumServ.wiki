@@ -140,3 +140,11 @@ Which will be simply merged by as;
     }
 }
 ```
+
+#### Sample step-by-step pool configuration
+
+##### Requirements
+
+* Coin daemon (find the coin's repo and build latest version from source)
+* For hybrid storage moge redis v2.6+ + mysql 
+* For MPOS compatibility mode: [https://github.com/MPOS/php-mpos/](MPOS) + mysql
