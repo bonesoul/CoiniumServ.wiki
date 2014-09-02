@@ -6,4 +6,4 @@ If you can't get it working, try support methods [here](https://github.com/Coini
 
 # Introduction
 
-This guide will help you get through configuring CoiniumServ server and getting it working. If you have still not installed it on your system, start by reading our [getting started](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started) guide.
+This guide will help you get through configuring CoiniumServ server and getting it working. If you have still not installed it on your system, start by reading our [getting started](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started) guide. This guide assumes you already completed the steps related to getting the project & compiling.
