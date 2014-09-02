@@ -264,7 +264,7 @@ CoiniumServ implements it's own payment-processor though it's optional. If you a
 ```javascript
 "payments": {
 	"enabled": true,
-        "interval": 60,
+    "interval": 60,
 	"minimum": 0.01
-	},
+},
 ```
