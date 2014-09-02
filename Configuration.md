@@ -36,3 +36,5 @@ cp config-example.json config.json
 ```
 
 Then we have to open config.json with your favorite text editor (gedit, vim, pico etc..) and change it according to our needs.
+
+![](http://i.imgur.com/DMQ6seu.png)
