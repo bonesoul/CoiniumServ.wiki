@@ -147,4 +147,17 @@ Which will be simply merged by as;
 
 * Coin daemon (find the coin's repo and build latest version from source)
 * For hybrid storage moge redis v2.6+ & mysql 
-* For MPOS compatibility mode: [https://github.com/MPOS/php-mpos/](MPOS) & mysql
+* For MPOS compatibility mode: [MPOS](https://github.com/MPOS/php-mpos/) & mysql
+
+##### Setup coin daemon
+
+Follow the build instructions for your coin daemon. Through out the guide we'll be using [litecoin](https://github.com/litecoin-project/litecoin) as our sample coin.
+
+Grab the coin daemon sources & compile;
+
+```
+git clone https://github.com/litecoin-project/litecoin.git
+cd litecoin\src
+make -f makefile.unix USE_UPNP=0
+strip litecoind
+```
