@@ -83,7 +83,13 @@ cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
 cp default-example.json default.json
 ```
 
+![](http://i.imgur.com/PoarV5T.png)
+
 #### Create per-pool configuration files
 
 Once we have default.json in-place, we can create per-pool configuration files based on [example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json).
 
+```shell
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+cp example.json your-pool.json
+```
