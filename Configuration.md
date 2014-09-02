@@ -268,3 +268,24 @@ CoiniumServ implements it's own payment-processor though it's optional. If you a
 	"minimum": 0.01
 },
 ```
+
+###### Stratum server section
+
+You have to configure the stratum service to let CoiniumServ listen for stratum-protocol based miners and assign a unique port for your all pools. You can also enable or disable variable-difficulty (vardiff) support here.
+
+```javascript
+"stratum": {
+		"enabled": true,
+		"bind": "0.0.0.0",
+		"port": 3333,
+		"diff": 16,
+        "vardiff": {
+            "enabled": true,
+            "minDiff": 8,
+            "maxDiff": 512,
+            "targetTime": 15,
+            "retargetTime": 90,
+            "variancePercent": 30
+        }
+},
+```
