@@ -56,3 +56,15 @@ By default, you'll see the following per-pool example files;
 * [example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json)
 
 ![](http://i.imgur.com/LrFCHHM.png)
+
+As CoiniumServ uses a very flexible configuration sub-system you have two different methods to configure pools.
+
+### Advanced per-pool configuration
+
+You can use [advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json) as a starting point and configure every specific bits;
+
+```shell
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+/home/user/Desktop/CoiniumServ/bin/Debug/config/pools
+cp advanced-example.json your-pool.json
+```
