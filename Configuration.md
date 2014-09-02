@@ -7,3 +7,11 @@ If you can't get it working, try support methods [here](https://github.com/Coini
 # Introduction
 
 This guide will help you get through configuring CoiniumServ server and getting it working. If you have still not installed it on your system, start by reading our [getting started](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started) guide. This guide assumes you already completed the steps related to getting the project & compiling.
+
+# Configuration files
+
+Once you got the project compiled, you have to first arrange configuration files. 
+
+##### Locating configuration files
+
+Let's assume that you have downloaded CoiniumServ to /home/bonesoul/Desktop/CoiniumServ and compiled the project with [build-mono-release.sh](https://github.com/CoiniumServ/CoiniumServ/blob/develop/build/extra/build-mono-release.sh) helper script.
