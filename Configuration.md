@@ -122,7 +122,7 @@ Now we can simply setup a few more parameters in our per-pool configuration file
 }
 ```
 
-Which will be simply merged by CoiniumServ as;
+Which will be simply merged by as;
 
 ```javascript
 "stratum": {
