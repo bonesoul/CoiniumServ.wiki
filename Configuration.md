@@ -348,4 +348,4 @@ In case of any problems & errors, first make sure that your json configuration f
 
 ##### Donation
 
-You are more then welcome to help the project by [https://github.com/CoiniumServ/CoiniumServ/wiki/Donation](donating). 
+You are more then welcome to help the project by [donating](https://github.com/CoiniumServ/CoiniumServ/wiki/Donation). 
