@@ -28,7 +28,7 @@ Your config files will exist in one of the following locations based on the mode
 
 ## Global configuration
 
-First we have copy config-example.json as config.json
+[Global configuration file](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/config-example.json) hosts common settings (stack, website and logging). First we have copy config-example.json as config.json
 
 ```shell
 cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
@@ -38,3 +38,5 @@ cp config-example.json config.json
 Then we have to open config.json with your favorite text editor (gedit, vim, pico etc..) and change it according to our needs.
 
 ![](http://i.imgur.com/DMQ6seu.png)
+
+As configuration files host their own documentation for all sections & parameters, it's pretty self explanatory. 
