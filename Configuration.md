@@ -164,7 +164,7 @@ strip litecoind
 
 Create configuration file for the coin (litecoin.conf);
 
-```json
+```shell
 daemon=1
 rpcuser=user
 rpcpassword=password
