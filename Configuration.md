@@ -76,7 +76,14 @@ While loading per-pool configuration files, CoiniumServ will merge them with the
 
 #### Configure common settings in default.json
 
+Copy default-example.json as default.json and put in common settings for all your pools.
+
 ```shell
 cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
 cp default-example.json default.json
 ```
+
+#### Create per-pool configuration files
+
+Once we have default.json in-place, we can create per-pool configuration files based on [example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json).
+
