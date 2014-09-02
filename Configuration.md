@@ -51,8 +51,8 @@ As CoiniumServ can host multiple pools together, you have to also create per-poo
 
 By default, you'll see the following per-pool example files;
 
-* [/home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools/advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json)
-* [/home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools/default-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/default-example.json)
-* [/home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools/example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json)
+* [advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json)
+* [default-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/default-example.json)
+* [example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json)
 
 ![](http://i.imgur.com/LrFCHHM.png)
