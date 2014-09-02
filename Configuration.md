@@ -228,3 +228,19 @@ Configure daemon rpc connection settings;
 		"password": "password"
 	},
 ```
+
+###### Wallet section
+
+You have to create a central wallet address for your pool which mined coins will arrive and then paid to miners from.
+
+```shell
+litecoind getaccountaddres ""
+```
+
+Then you have to put the generated address in your per-pool configuration file;
+
+```javascript
+ "wallet" : {
+        "address":  "n3Mvrshbf4fMoHzWZkDVbhhx4BLZCcU9oY"
+    },
+```
