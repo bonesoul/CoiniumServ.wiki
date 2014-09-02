@@ -68,3 +68,6 @@ cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
 /home/user/Desktop/CoiniumServ/bin/Debug/config/pools
 cp advanced-example.json your-pool.json
 ```
+
+[advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json) hosts every available configuration option and you can fine them based on your needs. Yet again per-pool configuration files also host their own documentation for all sections & parameters and it's pretty self explanatory. 
+
