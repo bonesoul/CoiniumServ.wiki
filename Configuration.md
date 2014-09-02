@@ -16,12 +16,12 @@ Once you got the project compiled, you have to first arrange configuration files
 
 Let's assume that you have downloaded CoiniumServ to 
 ```shell
-/home/user/Desktop/CoiniumServ
+/home/user/CoiniumServ
 ```
 Your config files will exist in one of the following locations based on the mode you compiled the project;
 ```shell
-/home/user/Desktop/CoiniumServ/bin/Debug/config
-/home/user/Desktop/CoiniumServ/bin/Release/config
+/home/user/CoiniumServ/bin/Debug/config
+/home/user/CoiniumServ/bin/Release/config
 ```
 
 Note: CoiniumServ uses json-based configuration files which you have to make sure that can be validated as json.
@@ -33,7 +33,7 @@ Note: CoiniumServ uses json-based configuration files which you have to make sur
 [Global configuration file](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/config-example.json) hosts common settings (stack, website and logging). First we have copy config-example.json as config.json
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+cd /home/user/CoiniumServ/bin/Debug/config
 cp config-example.json config.json
 ```
 
@@ -48,7 +48,7 @@ As configuration files host their own documentation for all sections & parameter
 As CoiniumServ can host multiple pools together, you have to also create per-pool configuration files. You need to create per-pool configuration files in;
 
 ```shell
-/home/user/Desktop/CoiniumServ/bin/Debug/config/pools
+/home/user/CoiniumServ/bin/Debug/config/pools
 ```
 
 By default, you'll see the following per-pool example files;
@@ -66,7 +66,7 @@ As CoiniumServ uses a very flexible configuration sub-system you have two differ
 You can use [advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json) as a starting point and configure every specific bits;
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
+cd /home/user/CoiniumServ/bin/Debug/config/pools
 cp advanced-example.json your-pool.json
 ```
 
@@ -81,7 +81,7 @@ While loading per-pool configuration files, CoiniumServ will merge them with the
 Copy default-example.json as default.json and put in common settings for all your pools.
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
+cd /home/user/CoiniumServ/bin/Debug/config/pools
 cp default-example.json default.json
 ```
 
@@ -92,7 +92,7 @@ cp default-example.json default.json
 Once we have default.json in-place, we can create per-pool configuration files based on [example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json).
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
+cd /home/user/CoiniumServ/bin/Debug/config/pools
 cp example.json your-pool.json
 ```
 
@@ -185,7 +185,7 @@ Run the coin daemon & let it sync with network. For more information check this 
 Make sure a corresponding coin.json file exist in;
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/coins
+cd /home/user/CoiniumServ/bin/Debug/config/coins
 ```
 
 Here is the example [litecoin.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/coins/litecoin.json) file;
@@ -206,7 +206,7 @@ Here is the example [litecoin.json](https://github.com/CoiniumServ/CoiniumServ/b
 Create litecoin.json and edit required parameters;
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
+cd /home/user/CoiniumServ/bin/Debug/config/pools
 cp example.json litecoin.json
 ```
 
@@ -334,7 +334,7 @@ Note that per-pool configuration files host few more sections & settings which a
 Once you have changed the settings for your needs, you are basically ready to run the server.
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/
+cd /home/user/CoiniumServ/bin/Debug/
 ./CoiniumServ
 ```
 
