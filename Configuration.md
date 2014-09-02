@@ -244,3 +244,15 @@ Then you have to put the generated address in your per-pool configuration file;
         "address":  "n3Mvrshbf4fMoHzWZkDVbhhx4BLZCcU9oY"
     },
 ```
+
+###### Rewards section
+
+Rewards section allows you to configure operational fees for the pool. Basically you can define an unlimited amount of recipients and percentage.
+
+In the following example, myxWybbhUkGzGF7yaf2QVNx3hh3HWTya5t address will recieve %1 of the all coins mined by our pool as operational fee.
+
+```javascript
+"rewards":  [
+        {"myxWybbhUkGzGF7yaf2QVNx3hh3HWTya5t": 1} 
+    ],
+```
