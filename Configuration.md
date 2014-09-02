@@ -208,3 +208,10 @@ cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
 cp example.json litecoin.json
 ```
 
+###### Coin section
+
+Coin section should point to our coin configuration file.
+
+```json
+"coin": "litecoin.json",
+```
