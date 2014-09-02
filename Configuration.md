@@ -257,7 +257,8 @@ In the following example, myxWybbhUkGzGF7yaf2QVNx3hh3HWTya5t address will reciev
     ],
 ```
 
-You can also setup a tiny percentage here to donate the CoiniumServ project. For instructions check [here](https://github.com/CoiniumServ/CoiniumServ/wiki/Donation). 
+You can also setup a tiny percentage here to donate the CoiniumServ project automatically. For instructions check [here](https://github.com/CoiniumServ/CoiniumServ/wiki/Donation). 
+
 ###### Payment processor section
 
 CoiniumServ implements it's own payment-processor though it's optional. If you are using mpos compatibility layer, you would like to disable payments and let MPOS handle it. Otherwise it's a good idea to enable payment-processor in order to pay the miners.
