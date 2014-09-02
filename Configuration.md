@@ -155,9 +155,18 @@ Follow the build instructions for your coin daemon. Through out the guide we'll 
 
 Grab the coin daemon sources & compile;
 
-```
+```shell
 git clone https://github.com/litecoin-project/litecoin.git
 cd litecoin\src
 make -f makefile.unix USE_UPNP=0
 strip litecoind
+```
+
+Create configuration file for the coin (litecoin.conf);
+
+```json
+daemon=1
+rpcuser=user
+rpcpassword=password
+rpcport=9334
 ```
