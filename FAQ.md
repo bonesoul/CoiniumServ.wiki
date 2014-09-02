@@ -14,13 +14,9 @@ Check [this](https://github.com/CoiniumServ/CoiniumServ/issues/211) and [this](h
 
 ### Development
 
-###### So, how do I compile this badboy?
-
-You'll need a C# compiler. Use either [Microsoft Visual Studio](http://www.microsoft.com/visualstudio/en-us/products) or [MonoDevelop](http://monodevelop.com/Download). If you can't figure it out with that, we're not likely to help unless it's an error in the build files.
-
 ###### I want to help the project - where should I start?
 
-First off, read [this](/CoiniumServ/CoiniumServ/wiki/Developers), our [source code](/CoiniumServ/CoiniumServ/tree/develop/src) and [docs](/CoiniumServ/CoiniumServ/tree/develop/docs).
+First off, read [this](/CoiniumServ/CoiniumServ/wiki/Developer's-Guide), our [source code](/CoiniumServ/CoiniumServ/tree/develop/src) and [docs](/CoiniumServ/CoiniumServ/wiki).
 
 We will probably only consider adding collaborators to the repository if you exhibit reasonable knowledge and help out in a big way. You can send us *any* pull-requests if you're not a collaborator.
 
