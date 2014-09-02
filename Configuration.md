@@ -40,3 +40,7 @@ Then we have to open config.json with your favorite text editor (gedit, vim, pic
 ![](http://i.imgur.com/DMQ6seu.png)
 
 As configuration files host their own documentation for all sections & parameters, it's pretty self explanatory. 
+
+## Per-pool configuration
+
+As CoiniumServ can host multiple pools together, you have to also create per-pool configuration files. You need to create per-pool configuration files in
