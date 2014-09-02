@@ -256,3 +256,15 @@ In the following example, myxWybbhUkGzGF7yaf2QVNx3hh3HWTya5t address will reciev
         {"myxWybbhUkGzGF7yaf2QVNx3hh3HWTya5t": 1} 
     ],
 ```
+
+###### Payment processor section
+
+CoiniumServ implements it's own payment-processor though it's optional. If you are using mpos compatibility layer, you would like to disable payments and let MPOS handle it. Otherwise it's a good idea to enable payment-processor in order to pay the miners.
+
+```javascript
+"payments": {
+	"enabled": true,
+        "interval": 60,
+	"minimum": 0.01
+	},
+```
