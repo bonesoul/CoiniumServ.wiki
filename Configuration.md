@@ -93,3 +93,50 @@ Once we have default.json in-place, we can create per-pool configuration files b
 cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
 cp example.json your-pool.json
 ```
+
+This allow us easier configuration of multiple pools. As an example, we can configure the common stratum parameters in default.json which will apply to all per-pool configuration files;
+
+```javascript
+"stratum": {
+    "bind": "0.0.0.0",
+    "diff": 16,
+    "vardiff": {
+        "minDiff": 8,
+        "maxDiff": 512,
+        "targetTime": 15,
+        "retargetTime": 90,
+        "variancePercent": 30
+    }
+}
+```
+
+Now we can simply setup a few more parameters in our per-pool configuration file;
+
+```javascript
+"stratum": {
+    "enabled": true,
+    "port": 3333,
+    "vardiff": {
+        "enabled": true
+    }
+}
+```
+
+Which will be simply merged by CoiniumServ as;
+
+```javascript
+"stratum": {
+    "enabled": true,
+    "bind": "0.0.0.0",
+    "port": 3333,
+    "diff": 16,
+    "vardiff": {
+        "enabled": true,
+        "minDiff": 8,
+        "maxDiff": 512,
+        "targetTime": 15,
+        "retargetTime": 90,
+        "variancePercent": 30
+    }
+}
+```
