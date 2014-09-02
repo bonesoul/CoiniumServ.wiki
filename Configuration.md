@@ -289,3 +289,38 @@ You have to configure the stratum service to let CoiniumServ listen for stratum-
         }
 },
 ```
+
+###### Storage section
+
+CoiniumServ supports multiple-storage layers; hybrid (redis+mysql), MPOS (mysql-only). You have to put in connection settings for the storage layer you selected here and enable it;
+
+```javascript
+"storage": {
+    "hybrid": {
+        "enabled": false,
+        "redis": {
+            "host": "127.0.0.1",
+            "port": 6379,
+            "password": "",
+            "databaseId": 0
+        },
+        "mysql": {
+            "host": "127.0.0.1",
+            "port": 3306,
+            "user": "username",
+            "password": "password",
+            "database": "db-name"
+        }
+    },
+    "mpos": {
+        "enabled": false,
+        "mysql": {
+            "host": "127.0.0.1",
+            "port": 3306,
+            "user": "username",
+            "password": "password",
+            "database": "db-name"
+        }
+    }
+},  
+```
