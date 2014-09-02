@@ -18,4 +18,8 @@ Let's assume that you have downloaded CoiniumServ to
 ```
 /home/bonesoul/Desktop/CoiniumServ
 ```
-and compiled the project with [build-mono-release.sh](https://github.com/CoiniumServ/CoiniumServ/blob/develop/build/extra/build-mono-release.sh) helper script.
+Your config files will exist in one of the following locations based on the mode you compiled the project;
+```
+/home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+/home/bonesoul/Desktop/CoiniumServ/bin/Release/config
+```
