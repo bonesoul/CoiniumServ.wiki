@@ -338,4 +338,6 @@ cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/
 ./CoiniumServ
 ```
 
-If your configuration files are all okay, the CoiniumServ should be running and start serving the miners.
+If your configuration files are all okay, the CoiniumServ should be running and start serving the miners. If any problems exist with your configuration file, it'll be complaining about them and require you to fix them.
+
+![](http://i.imgur.com/HvaPVrZ.png)
