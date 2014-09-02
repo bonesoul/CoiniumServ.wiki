@@ -65,7 +65,6 @@ You can use [advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/b
 
 ```shell
 cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
-/home/user/Desktop/CoiniumServ/bin/Debug/config/pools
 cp advanced-example.json your-pool.json
 ```
 
@@ -74,3 +73,10 @@ cp advanced-example.json your-pool.json
 ### Default per-pool configuration
 
 While loading per-pool configuration files, CoiniumServ will merge them with the [default.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/default-example.json) if it does exist, basically allowing you to put your common settings and then only change the required parameters in your per-pool configuration files.
+
+#### Configure common settings in default.json
+
+```shell
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+cp default-example.json default.json
+```
