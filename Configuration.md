@@ -329,7 +329,7 @@ CoiniumServ supports multiple-storage layers; hybrid (redis+mysql), MPOS (mysql-
 
 Note that per-pool configuration files host few more sections & settings which are already documented within the sample file itself.
 
-##### Run
+##### Running the server
 
 Once you have changed the settings for your needs, you are basically ready to run the server.
 
@@ -341,3 +341,7 @@ cd /home/user/CoiniumServ/bin/Debug/
 If your configuration files are all okay, the CoiniumServ should be running and start serving the miners. If any problems exist with your configuration file, it'll be complaining about them and require you to fix them.
 
 ![](http://i.imgur.com/HvaPVrZ.png)
+
+##### Troubleshooting
+
+In case of any problems & errors, first make sure that your json configuration files are valid. If you still can't fix the problem, you can get support by methods listed [https://github.com/CoiniumServ/CoiniumServ#support](here).
