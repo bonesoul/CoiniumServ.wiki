@@ -34,3 +34,5 @@ First we have copy config-example.json as config.json
 cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
 cp config-example.json config.json
 ```
+
+Then we have to open config.json with your favorite text editor (gedit, vim, pico etc..) and change it according to our needs.
