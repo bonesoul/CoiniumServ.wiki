@@ -24,6 +24,8 @@ Your config files will exist in one of the following locations based on the mode
 /home/user/Desktop/CoiniumServ/bin/Release/config
 ```
 
+Note: CoiniumServ uses json-based configuration files which you have to make sure that can be validated as json.
+
 ![](http://i.imgur.com/mHcyNiQ.png)
 
 ## Global configuration
@@ -324,3 +326,16 @@ CoiniumServ supports multiple-storage layers; hybrid (redis+mysql), MPOS (mysql-
     }
 },  
 ```
+
+Note that per-pool configuration files host few more sections & settings which are already documented within the sample file itself.
+
+##### Run
+
+Once you have changed the settings for your needs, you are basically ready to run the server.
+
+```shell
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/
+./CoiniumServ
+```
+
+If your configuration files are all okay, the CoiniumServ should be running and start serving the miners.
