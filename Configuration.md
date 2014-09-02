@@ -64,7 +64,7 @@ As CoiniumServ uses a very flexible configuration sub-system you have two differ
 You can use [advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json) as a starting point and configure every specific bits;
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
 cp advanced-example.json your-pool.json
 ```
 
@@ -79,7 +79,7 @@ While loading per-pool configuration files, CoiniumServ will merge them with the
 Copy default-example.json as default.json and put in common settings for all your pools.
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
 cp default-example.json default.json
 ```
 
@@ -90,7 +90,7 @@ cp default-example.json default.json
 Once we have default.json in-place, we can create per-pool configuration files based on [example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json).
 
 ```shell
-cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/pools
 cp example.json your-pool.json
 ```
 
@@ -172,3 +172,24 @@ rpcport=9334
 ```
 
 Run the coin daemon & let it sync with network. For more information check this [guide](https://en.bitcoin.it/wiki/Running_bitcoind).
+
+##### Setup coin config
+
+Make sure a corresponding coin.json file exist in;
+
+```shell
+cd /home/bonesoul/Desktop/CoiniumServ/bin/Debug/config/coins
+```
+
+Here is the example [litecoin.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/coins/litecoin.json) file;
+
+```javascript
+{
+    "name": "Litecoin",
+    "symbol": "LTC",
+    "algorithm": "scrypt",
+    "blockExplorer": "http://block-explorer.com",
+    "peerMagic": "fbc0b6db",
+    "peerMagicTestnet": "fcc1b7dc"
+}
+```
