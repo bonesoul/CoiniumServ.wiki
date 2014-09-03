@@ -1,0 +1,13 @@
+CoiniumServ is an platform-agnostic software which can either run over [mono](http://www.mono-project.com/) or [.net](http://www.microsoft.com/net). To get CoiniumServ running, all you have to do is ensuring you do have either mono or .net installed on your system;
+
+* Linux/Unix over [mono](http://www.mono-project.com/).
+* MacOS over [mono](http://www.mono-project.com/).
+* Windows over [.Net](http://www.microsoft.com/net).
+
+* Compiling And Installing
+  * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
+  * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux) - [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu)
+  * [MacOS](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-MacOS)
+
+* Setup and Configuration
+  * [Configuration](/CoiniumServ/CoiniumServ/wiki/Configuration)
