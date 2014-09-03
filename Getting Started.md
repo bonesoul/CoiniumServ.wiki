@@ -18,6 +18,10 @@ Once you download the package, extract the contents to a suitable folder;
 
 ![](http://i.imgur.com/gnspINk.png)
 
+Then you can simply run the **CoiniumServ.exe**
+
+![](http://i.imgur.com/MhJkZxT.png)
+
 * Compiling And Installing
   * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
   * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux) - [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu)
