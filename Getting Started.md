@@ -22,7 +22,15 @@ Then you can simply run the **CoiniumServ.exe**
 
 ![](http://i.imgur.com/MhJkZxT.png)
 
-* Compiling And Installing
+## Compiling from source
+
+If you like you can get the sources of the project and compile yourself.
+
+### Requirements
+
+* Windows - [Visual Studio](http://www.visualstudio.com/)
+* Linux / MacOS - [mono](http://www.mono-project.com/)
+
   * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
   * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux) - [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu)
   * [MacOS](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-MacOS)
