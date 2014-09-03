@@ -1,3 +1,5 @@
+## Requirements
+
 CoiniumServ is an platform-agnostic software which can either run over [mono](http://www.mono-project.com/) or [.net](http://www.microsoft.com/net). To get CoiniumServ running, all you have to do is ensuring you do have either mono or .net installed on your system;
 
 * Linux/Unix over [mono](http://www.mono-project.com/).
