@@ -22,6 +22,8 @@ Then you can simply run the **CoiniumServ.exe**
 
 ![](http://i.imgur.com/MhJkZxT.png)
 
+Then you have to [configure](https://github.com/CoiniumServ/CoiniumServ/wiki/Configuration) the server to get it working.
+
 ## Compiling from source
 
 If you like you can get the sources of the project and compile yourself.
