@@ -30,6 +30,16 @@ If you like you can get the sources of the project and compile yourself.
 
 * Windows - [Visual Studio](http://www.visualstudio.com/)
 * Linux / MacOS - [mono](http://www.mono-project.com/)
+* Git (optional - as you can also download the source files from releases page directly too)
+
+### Getting sources
+
+```bash
+git clone https://github.com/CoiniumServ/CoiniumServ.git
+cd CoiniumServ
+git submodule init
+git submodule update
+```
 
   * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
   * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux) - [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu)
