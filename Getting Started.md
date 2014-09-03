@@ -43,9 +43,10 @@ git submodule init
 git submodule update
 ```
 
+Once you got the sources, follow the appropriate guide below;
+
   * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
   * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux) - [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu)
   * [MacOS](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-MacOS)
 
-* Setup and Configuration
-  * [Configuration](/CoiniumServ/CoiniumServ/wiki/Configuration)
+Then you have to [configure](https://github.com/CoiniumServ/CoiniumServ/wiki/Configuration) the server to get it working.
