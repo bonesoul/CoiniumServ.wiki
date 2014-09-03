@@ -8,6 +8,12 @@ CoiniumServ is an platform-agnostic software which can either run over [mono](ht
 
 Once you do have either mono/.net installed, you can then run CoiniumServ. You have basically two options; compiling from source or using a binary distribution.
 
+## Binary Distribution
+
+Check out the [releases](https://github.com/CoiniumServ/CoiniumServ/releases) page for latest release and download it your system and extract.
+
+![](http://i.imgur.com/MDYxtOO.png)
+
 * Compiling And Installing
   * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
   * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux) - [Ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu)
