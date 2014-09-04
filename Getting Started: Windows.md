@@ -12,6 +12,8 @@ You can find the executables in either bin\Release or bin\Debug folder (based on
 
 Then you have to [configure](https://github.com/CoiniumServ/CoiniumServ/wiki/Configuration) the server to get it working.
 
-## Video Guide
+### Video Guide
 
-![](http://img.youtube.com/vi/9B3GoRzs3ww/sddefault.jpg)
+Check the video guide below for installation instructions;
+
+[![](http://img.youtube.com/vi/9B3GoRzs3ww/sddefault.jpg)](http://www.youtube.com/watch?v=9B3GoRzs3ww)
