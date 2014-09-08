@@ -1,6 +1,6 @@
 As CoiniumServ is still in development and it's more then expected to encounter bugs.
 
-When you are reporting an issue or asking help in irc/forums, please make sure to use the following pattern and include the necessary info;
+When you are reporting an [issue](https://github.com/CoiniumServ/CoiniumServ/issues) or asking help in irc/forums, please make sure to use the following pattern and include the necessary info;
 
 **Sample bug report**
 
