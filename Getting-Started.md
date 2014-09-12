@@ -10,7 +10,7 @@ Once you do have either mono/.net installed, you can then run CoiniumServ. You h
 
 ## Binary Distribution
 
-Check out the [releases](https://github.com/CoiniumServ/CoiniumServ/releases) page for latest release and download it your system. Our binary distributions can work on any platform including Windows, Linux and MacOS.
+Our binary distributions can work on any platform including Windows, Linux and MacOS.
 
 ![](http://i.imgur.com/MDYxtOO.png)
 
