@@ -2,6 +2,7 @@
 * [Getting Started](/CoiniumServ/CoiniumServ/wiki/Getting-Started)
 * [Configuration](/CoiniumServ/CoiniumServ/wiki/Configuration)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
+* [Tutorials](/CoiniumServ/CoiniumServ/wiki/Tutorials)
 * [Donation](/CoiniumServ/CoiniumServ/wiki/Donation)
 * [How to ask questions and report bugs?](/CoiniumServ/CoiniumServ/wiki/How-to-ask-questions-and-report-bugs%3F)
 
