@@ -7,8 +7,8 @@ git clone https://github.com/CoiniumServ/CoiniumServ.git
 cd CoiniumServ
 git submodule init
 git submodule update
-cd build/extra
-./build-mono-debug.sh 
+cd build/release
+./build.sh
 ```
 
 We have also detailed guides for [ubuntu](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Ubuntu).
