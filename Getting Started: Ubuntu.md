@@ -8,8 +8,8 @@ git clone https://github.com/CoiniumServ/CoiniumServ.git
 cd CoiniumServ
 git submodule init
 git submodule update
-cd build/extra
-./build-mono-debug.sh 
+cd build/release
+./build.sh
 ```
 
 ###### Ubuntu 14.04 (Trusty Tahr)
