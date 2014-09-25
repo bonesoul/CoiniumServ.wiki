@@ -132,5 +132,8 @@ You can add here log targets with different settings.
 
 * **enabled**: Is the target enabled?
 * **type**: Type of the target.
-  * file: Name of the file.
-  * 
+  * **file**: Plain file log.
+  * **packet**: Specially formatted file that logs network packets for debugging purposes.
+* **filename**: Name of the file.
+* **rolling**: Enable this true to create files for each day.
+* **level**: Minimum log level the target will emit.
