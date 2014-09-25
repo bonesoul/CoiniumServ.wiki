@@ -25,4 +25,4 @@ Then you can compile the sources using;
 ```bash
 cd build/release
 ./build.sh
-```bash
+```
