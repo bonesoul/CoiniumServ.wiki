@@ -65,3 +65,6 @@ Settings for embedded web-server and front-end
         }
     }
 ```
+
+* **enabled**: Is the embedded web-server enabled?
+* **bind**: Interface that embedded web-server will bind. Leave this empty to let it bind on all available interfaces.
