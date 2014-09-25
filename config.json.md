@@ -80,3 +80,13 @@ Social button settings for your pool stack that will be rendered in web front-en
 * **facebook**: Url of your pool's Facebookaccount.
 * **googleplus**: Url of your pool's Google+ account.
 * **youtube**: Url of your pool's Youtube account.
+
+#### Backend settings
+
+If enabled, backend will available for pool administrator's use.
+
+##### Metrics
+
+Settings for metrics interface which is only enabled within debug mode.
+
+* **enabled**: If enabled, a metrics interface for performance measures will be available over /metrics page. Should be only  used for development & debugging purposes.
