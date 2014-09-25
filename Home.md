@@ -12,4 +12,5 @@
 #### Developers
 * [Developer's Guide](/CoiniumServ/CoiniumServ/wiki/Developer's-Guide)
 * [Developement Model](/CoiniumServ/CoiniumServ/wiki/Development-Model)
+* [Developer FAQ](/CoiniumServ/CoiniumServ/wiki/Developer-FAQ)
 * [Technical Documentation](/CoiniumServ/CoiniumServ/wiki/Technical-Documentation)
