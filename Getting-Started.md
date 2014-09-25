@@ -28,19 +28,7 @@ Then you have to [configure](https://github.com/CoiniumServ/CoiniumServ/wiki/Con
 
 If you like you can get the sources of the project and compile yourself.
 
-### Windows
-
-#### Requirements
-* [git](http://msysgit.github.io/)
-* [Visual Studio 2013+](http://www.visualstudio.com/)
-
-### Requirements
-
-* Windows - [Visual Studio](http://www.visualstudio.com/)
-* Linux / MacOS - [mono](http://www.mono-project.com/)
-* Git (optional - as you can also download the source files from releases page directly too)
-
-### Getting sources
+### Getting the sources
 
 ```bash
 git clone https://github.com/CoiniumServ/CoiniumServ.git
