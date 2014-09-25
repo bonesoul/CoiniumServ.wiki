@@ -1,6 +1,4 @@
-You need at least mono **3.2.x+** series to be able to build & run CoiniumServ. To do so, follow the instructions over [here](http://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt).
-
-Additionally you'll need to install git-core package. Once done, you can issue the following build process;
+You need at least mono **3.2.x+** series to be able to build & run CoiniumServ. You can issue the following command for build process;
 
 ```bash
 git clone https://github.com/CoiniumServ/CoiniumServ.git
