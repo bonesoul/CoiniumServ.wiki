@@ -28,17 +28,6 @@ Then you have to [configure](https://github.com/CoiniumServ/CoiniumServ/wiki/Con
 
 If you like you can get the sources of the project and compile yourself.
 
-### Getting the sources
-
-```bash
-git clone https://github.com/CoiniumServ/CoiniumServ.git
-cd CoiniumServ
-git submodule init
-git submodule update
-```
-
-Once you got the sources, follow the appropriate guide below;
-
   * [Windows](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Windows)
   * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux)
   * [MacOS](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-MacOS)
