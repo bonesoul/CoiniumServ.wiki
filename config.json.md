@@ -35,7 +35,7 @@ Contains the statistics configuration settings which are used by the web front-e
 "statistics": {
         "updateInterval": 60,
         "hashrateWindow": 300
-    },
+    }
 ```
 
 * **updateInterval**: Update interval in seconds for updating settings.
