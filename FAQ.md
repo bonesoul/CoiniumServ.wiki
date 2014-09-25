@@ -6,7 +6,7 @@ FAQ is available over our support site [here](https://coinium.freshdesk.com/supp
 
 Check our [daemonize](/CoiniumServ/CoiniumServ/wiki/Daemonize) guide for that.
 
-# Development
+### Developer FAQ
 
 **I want to help the project - where should I start?**
 
