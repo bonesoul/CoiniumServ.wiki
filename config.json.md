@@ -68,3 +68,15 @@ Settings for embedded web-server and front-end
 
 * **enabled**: Is the embedded web-server enabled?
 * **bind**: Interface that embedded web-server will bind. Leave this empty to let it bind on all available interfaces.
+* **port**: Port that embedded web-server listen for http connections.
+* **template**: Name of the template that will be used. It should exist in bin/Release/web.
+
+#### Social settings
+
+Social button settings for your pool stack that will be rendered in web front-end. Leave them as empty to disable rendering them.
+
+* **rss**: RSS url for your pool's blog.
+* **twitter**: Url of your pool's Twitter account.
+* **facebook**: Url of your pool's Facebookaccount.
+* **googleplus**: Url of your pool's Google+ account.
+* **youtube**: Url of your pool's Youtube account.
