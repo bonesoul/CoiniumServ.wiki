@@ -93,8 +93,11 @@ Settings for metrics interface which is only enabled within debug mode.
 
 ### Logging Configuration
 
+Contains settings for logging subsystem.
+
 ```json
-"root": "logs",
+{
+    "root": "logs",
     "targets": [
         {
             "enabled": true,
@@ -118,4 +121,5 @@ Settings for metrics interface which is only enabled within debug mode.
             "level": "verbose"
         }
     ]
+}
 ```
