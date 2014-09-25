@@ -17,10 +17,10 @@ Stack configuration hosts the settings for your pool stack.
     }
 ```
 
-* **Name**:  Name of the pool stack, that will be rendered over various places in your frontend.
+* **name**:  Name of the pool stack, that will be rendered over various places in your frontend.
 
 #### nodes
 
 Contains the list of your stratum server nodes over different geographic locations.
 
-* Location: Set here the geographic location of your server. Make sure to use the [two-letter](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) country code as web frontend will be rendering a flag icon using it.
+* **location**: Set here the geographic location of your server. Make sure to use the [two-letter](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) country code as web frontend will be rendering a flag icon using it.
