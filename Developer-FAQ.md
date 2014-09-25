@@ -1,5 +1,3 @@
-### Developer FAQ
-
 **I want to help the project - where should I start?**
 
 First off, read [this](/CoiniumServ/CoiniumServ/wiki/Developer's-Guide), our [source code](/CoiniumServ/CoiniumServ/tree/develop/src) and [docs](/CoiniumServ/CoiniumServ/wiki).
