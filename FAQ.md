@@ -1,6 +1,6 @@
 FAQ is available over our support site [here](https://coinium.freshdesk.com/support/solutions/folders/5000048932).
 
-# Misc
+### Misc
 
 **How can I monitor the process and keep it running?**
 
