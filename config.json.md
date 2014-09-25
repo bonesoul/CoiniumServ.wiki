@@ -2,6 +2,8 @@
 
 ### Stack Configuration
 
+Stack configuration hosts the settings for your pool stack.
+
 ```json
     "stack": {
         "name": "CoiniumServ.com",
@@ -14,3 +16,5 @@
         ]
     }
 ```
+
+* **name**:  Name of the pool stack, that will be rendered over various places in your frontend.
