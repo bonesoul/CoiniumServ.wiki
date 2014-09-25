@@ -22,9 +22,7 @@ sudo apt-get install git-core mono-complete
 
 ###### Other Ubuntu versions
 
-You have to install mono 3.x series first by following the instructions over;
-* https://launchpad.net/~directhex/+archive/monoxide
-* http://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt
+You have to install mono 3.x series first by following the instructions over [here](https://launchpad.net/~directhex/+archive/monoxid) and [here](http://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt)
 
 ####### Ubuntu 13.10 (Saucy)
 
