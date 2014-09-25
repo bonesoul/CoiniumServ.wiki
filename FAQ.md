@@ -1,4 +1,4 @@
-Faq is available over our support site [here](https://coinium.freshdesk.com/support/solutions/folders/5000048932).
+FAQ is available over our support site [here](https://coinium.freshdesk.com/support/solutions/folders/5000048932).
 
 # Misc
 
