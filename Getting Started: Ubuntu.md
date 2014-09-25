@@ -17,7 +17,7 @@ cd build/release
 You can simply use our ubuntu installer script;
 
 ```bash
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
+sudo apt-get install git-core mono-complete
 ```
 
 ###### Other Ubuntu versions
@@ -32,12 +32,8 @@ Add repository to /etc/apt/sources.list
 ```
 deb http://ppa.launchpad.net/directhex/monoxide/ubuntu saucy main 
 deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu saucy main 
-```
-
-Then follow the steps
-```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
+sudo apt-get install git-core mono-complete
 ```
 
 ####### Ubuntu 13.04 (Raring)
@@ -46,12 +42,8 @@ Add repository to /etc/apt/sources.list
 ```
 deb http://ppa.launchpad.net/directhex/monoxide/ubuntu raring main 
 deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu raring main 
-```
-
-Then follow the steps
-```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
+sudo apt-get install git-core mono-complete
 ```
 
 ####### Ubuntu 12.04 (Precise)
@@ -60,24 +52,15 @@ Add repository to /etc/apt/sources.list
 ```
 deb http://ppa.launchpad.net/directhex/monoxide/ubuntu precise main 
 deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu precise main 
-```
-
-Then follow the steps
-```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
+sudo apt-get install git-core mono-complete
 ```
-
 ####### Ubuntu 10.04 (Lucid)
 
 Add repository to /etc/apt/sources.list
 ```
 deb http://ppa.launchpad.net/directhex/monoxide/ubuntu lucid main 
 deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu lucid main 
-```
-
-Then follow the steps
-```bash
 sudo apt-get update
-wget -O - https://raw.githubusercontent.com/CoiniumServ/CoiniumServ/develop/contrib/installers/ubuntu.sh | bash
+sudo apt-get install git-core mono-complete
 ```
