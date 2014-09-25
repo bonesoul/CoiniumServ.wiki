@@ -3,7 +3,9 @@
 * mono __3.2.x+__
 * git
 
-You need at least mono **3.2.x+** series to be able to build & run CoiniumServ. You can issue the following command for build process;
+## Mono
+
+Follow the instructions over [here](http://www.mono-project.com/download/#download-lin) to install mono on your system.
 
 ```bash
 git clone https://github.com/CoiniumServ/CoiniumServ.git
