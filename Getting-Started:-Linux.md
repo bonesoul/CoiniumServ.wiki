@@ -1,6 +1,6 @@
 # Requirements
 
-* mono __3.2.x+__
+* [mono](http://www.mono-project.com/) __3.2.x+__
 * git
 
 ### Mono
@@ -19,6 +19,8 @@ git submodule update
 ```
 
 ### Building
+
+Then you can compile the sources using;
 
 ```bash
 cd build/release
