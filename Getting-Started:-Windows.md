@@ -1,4 +1,22 @@
-Once you got the sources, you can compile CoiniumServ on Windows using Visual Studio. First navigate to sources folder and open the CoiniumServ.sln in build\ folder.
+### Requirements
+
+- [git](http://msysgit.github.io/)
+- [Visual Studio 2013](http://www.visualstudio.com/)
+
+### Getting the sources
+
+You can download the sources using git;
+
+```bash
+git clone https://github.com/CoiniumServ/CoiniumServ.git
+cd CoiniumServ
+git submodule init
+git submodule update
+```
+
+### Building
+
+Once you got the sources, you can compile on Windows using Visual Studio. First navigate to sources folder and open the CoiniumServ.sln in build\ folder.
 
 ![](http://i.imgur.com/yjtgmTW.png)
 
