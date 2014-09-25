@@ -90,3 +90,32 @@ If enabled, backend will available for pool administrator's use.
 Settings for metrics interface which is only enabled within debug mode.
 
 * **enabled**: If enabled, a metrics interface for performance measures will be available over /metrics page. Should be only  used for development & debugging purposes.
+
+### Logging Configuration
+
+```json
+"root": "logs",
+    "targets": [
+        {
+            "enabled": true,
+            "type": "file",
+            "filename": "server.log",
+            "rolling": false,
+            "level": "information"
+        },
+        {
+            "enabled": true,
+            "type": "file",
+            "filename": "debug.log",
+            "rolling": false,
+            "level": "verbose"
+        },
+        {
+            "enabled": false,
+            "type": "packet",
+            "filename": "packet.log",
+            "rolling": false,
+            "level": "verbose"
+        }
+    ]
+```
