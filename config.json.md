@@ -23,6 +23,20 @@ Stack configuration hosts the settings for your pool stack.
 
 Contains the list of your stratum server nodes over different geographic locations.
 
-* **location**: Set here the geographic location of your server. Make sure to use the [two-letter](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) country code as web frontend will be rendering a flag icon using it.
+* **location**: Set here the geographic location of your server. Make sure to use the [two-letter](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) country code as web front-end will be rendering a flag icon using it.
 * **address**: ip/domain of the server hosting the node.
 * **default**: set this true if you want to set this node as the default one in the stack.
+
+### Statistics Configuration
+
+Contains the statistics configuration settings which are used by the web front-end.
+
+```json
+"statistics": {
+        "updateInterval": 60,
+        "hashrateWindow": 300
+    },
+```
+
+* **updateInterval**: Update interval in seconds for updating settings.
+* **hashrateWindow**: How many seconds worth of shares should be included in to calculate hashrate data.
