@@ -40,3 +40,28 @@ Contains the statistics configuration settings which are used by the web front-e
 
 * **updateInterval**: Update interval in seconds for updating settings.
 * **hashrateWindow**: How many seconds worth of shares should be included in to calculate hashrate data.
+
+### Website Configuration
+
+Settings for embedded web-server and front-end
+
+```json
+    "website": {
+        "enabled": true,
+        "bind": "",
+        "port": 80,
+        "template": "default",
+        "social": {
+            "rss": "http: //bit.ly/1qheogE",
+            "twitter": "https: //twitter.com/coinium",
+            "facebook": "https: //www.facebook.com/pages/Coiniumorg/639179226128343",
+            "googleplus": "https: //plus.google.com/+CoiniumOrgNetwork/about",
+            "youtube": "http: //www.youtube.com/user/CoiniumNetwork/"
+        },
+        "backend": {
+            "metrics": {
+                "enabled": false
+            }
+        }
+    }
+```
