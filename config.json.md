@@ -24,3 +24,5 @@ Stack configuration hosts the settings for your pool stack.
 Contains the list of your stratum server nodes over different geographic locations.
 
 * **location**: Set here the geographic location of your server. Make sure to use the [two-letter](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) country code as web frontend will be rendering a flag icon using it.
+* **address**: ip/domain of the server hosting the node.
+* **default**: set this true if you want to set this node as the default one in the stack.
