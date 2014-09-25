@@ -20,45 +20,8 @@ You can simply use our ubuntu installer script;
 sudo apt-get install git-core mono-complete
 ```
 
-###### Other Ubuntu versions
+###### More
 
-You have to install mono 3.x series first by following the instructions over [here](https://launchpad.net/~directhex/+archive/monoxid) and [here](http://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt).
-
-####### Ubuntu 13.10 (Saucy)
-
-Add repository to /etc/apt/sources.list
-```
-deb http://ppa.launchpad.net/directhex/monoxide/ubuntu saucy main 
-deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu saucy main 
-sudo apt-get update
-sudo apt-get install git-core mono-complete
-```
-
-####### Ubuntu 13.04 (Raring)
-
-Add repository to /etc/apt/sources.list
-```
-deb http://ppa.launchpad.net/directhex/monoxide/ubuntu raring main 
-deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu raring main 
-sudo apt-get update
-sudo apt-get install git-core mono-complete
-```
-
-####### Ubuntu 12.04 (Precise)
-
-Add repository to /etc/apt/sources.list
-```
-deb http://ppa.launchpad.net/directhex/monoxide/ubuntu precise main 
-deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu precise main 
-sudo apt-get update
-sudo apt-get install git-core mono-complete
-```
-####### Ubuntu 10.04 (Lucid)
-
-Add repository to /etc/apt/sources.list
-```
-deb http://ppa.launchpad.net/directhex/monoxide/ubuntu lucid main 
-deb-src http://ppa.launchpad.net/directhex/monoxide/ubuntu lucid main 
-sudo apt-get update
-sudo apt-get install git-core mono-complete
-```
+For detailed installation instructions check;
+* http://www.mono-project.com/download/#download-lin
+* https://launchpad.net/~directhex/+archive/monoxid
