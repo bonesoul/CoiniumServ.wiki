@@ -123,3 +123,14 @@ Contains settings for logging subsystem.
     ]
 }
 ```
+
+* **root**: Root folder name that the logs will be put in.
+
+#### Targets
+
+You can add here log targets with different settings.
+
+* **enabled**: Is the target enabled?
+* **type**: Type of the target.
+  * file: Name of the file.
+  * 
