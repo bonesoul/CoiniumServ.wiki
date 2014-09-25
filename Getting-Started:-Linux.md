@@ -1,3 +1,8 @@
+# Requirements
+
+* mono __3.2.x+__
+* git
+
 You need at least mono **3.2.x+** series to be able to build & run CoiniumServ. You can issue the following command for build process;
 
 ```bash
