@@ -18,3 +18,9 @@ Stack configuration hosts the settings for your pool stack.
 ```
 
 * **name**:  Name of the pool stack, that will be rendered over various places in your frontend.
+
+#### nodes
+
+Contains the list of your stratum server nodes over different geographic locations.
+
+* location
