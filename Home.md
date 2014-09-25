@@ -1,6 +1,7 @@
 #### Guides
 * [Getting Started](/CoiniumServ/CoiniumServ/wiki/Getting-Started)
 * [Configuration](/CoiniumServ/CoiniumServ/wiki/Configuration)
+  * test
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
 * [Tutorials](/CoiniumServ/CoiniumServ/wiki/Tutorials)
 * [Donation](/CoiniumServ/CoiniumServ/wiki/Donation)
