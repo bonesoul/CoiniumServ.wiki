@@ -32,6 +32,4 @@ If you like you can get the sources of the project and compile yourself.
   * [Linux](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-Linux)
   * [MacOS](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started:-MacOS)
 
-Link text <http://example.com/>
-
 Then you have to [configure](https://github.com/CoiniumServ/CoiniumServ/wiki/Configuration) the server to get it working.
