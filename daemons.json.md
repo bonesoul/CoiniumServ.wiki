@@ -28,3 +28,4 @@ Contains extra daemon connections as an array.
 * **port**: the port coin daemon is listening on.
 * **username**: username for rpc connection.
 * **password**: password for rpc connection.
+* **timeout**: timeout for rpc requests.
