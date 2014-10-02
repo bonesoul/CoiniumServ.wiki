@@ -29,7 +29,7 @@ Contains the settings for pool's daemon connection.
     }
 ```
 
-* **host**: ip/hostname of coin-daemon.
+* **host**: ip/hostname of daemon.
 * **port**: the port coin daemon is listening on.
 * **username**: username for rpc connection.
 * **password**: password for rpc connection.
