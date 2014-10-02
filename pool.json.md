@@ -119,3 +119,40 @@ Contains settings for the job-manager.
 
 * **blockRefresh**: timeout in miliseconds to poll coin daemon for a new block.
 * **rebroadcast**: if now new blocks are found in this many seconds, a new job will be created and broadcasted.
+
+### Stratum Server configuration
+
+Contains the settings for stratum server.
+
+```json
+"stratum": {
+    "enabled": true,
+    "bind": "0.0.0.0",
+    "port": 3333,
+    "diff": 16,
+    "vardiff": {
+        "enabled": true,
+        "minDiff": 8,
+        "maxDiff": 512,
+        "targetTime": 15,
+        "retargetTime": 90,
+        "variancePercent": 30
+    }
+}
+```
+
+#### Stratum
+
+* **enabled**: set this true to enable stratum server.
+* **bind**: interface to bind stratum server.
+* **port**: port to listen for stratum connections.
+* **diff**: default difficulty assigned to newly connected miners.
+
+#### Vardiff
+
+* **enabled**: set this true to enable variable-difficulty support.
+* **minDiff**: minimum difficulty that can be assigned to miners.
+* **maxDiff**: maximum difficulty that can be assigned to miners.
+* **targetTime**: try to get a single share per this many seconds from miner.
+* **retargetTime**: retarget a miners difficulty ever this many seconds.
+* **variancePercent**: allow difficulty for a miner to vary this percent without retargeting.
