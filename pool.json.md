@@ -141,14 +141,14 @@ Contains the settings for stratum server.
 }
 ```
 
-#### Stratum
+##### Stratum
 
 * **enabled**: set this true to enable stratum server.
 * **bind**: interface to bind stratum server.
 * **port**: port to listen for stratum connections.
 * **diff**: default difficulty assigned to newly connected miners.
 
-#### Vardiff
+##### Vardiff
 
 * **enabled**: set this true to enable variable-difficulty support.
 * **minDiff**: minimum difficulty that can be assigned to miners.
