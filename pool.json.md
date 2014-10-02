@@ -37,7 +37,7 @@ Contains the settings for pool's daemon connection.
 * **password**: password for rpc connection.
 * **timeout**: timeout for rpc requests.
 
-### Meta Configuration
+### Meta configuration
 
 Contains meta information about the pool.
 
@@ -51,7 +51,7 @@ Contains meta information about the pool.
 * **motd**: message of the day sent to connected miners.
 * **txMessage**: message to be included used within generation transactions.
 
-### Wallet Configuration
+### Wallet configuration
 
 Contains the address of the pool's central wallet.
 
