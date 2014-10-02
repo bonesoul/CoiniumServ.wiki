@@ -51,7 +51,7 @@ Contains meta information about the pool.
 * **motd**: message of the day sent to connected miners.
 * **txMessage**: message to be included used within generation transactions.
 
-### Central Wallet Configuration
+### Wallet Configuration
 
 Contains the address of the pool's central wallet.
 
