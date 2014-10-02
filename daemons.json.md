@@ -21,3 +21,10 @@ Contains extra daemon connections as an array.
         }
     ]
 ```
+
+* **enabled**: Is the connection enabled?
+* **coin**: name of the coin configuration file that should exist in config/coins/.
+* **host**: ip/hostname of coin-daemon.
+* **port**: the port coin daemon is listening on.
+* **username**: username for rpc connection.
+* **password**: password for rpc connection.
