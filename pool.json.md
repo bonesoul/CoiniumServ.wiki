@@ -36,3 +36,17 @@ Contains the settings for pool's daemon connection.
 * **username**: username for rpc connection.
 * **password**: password for rpc connection.
 * **timeout**: timeout for rpc requests.
+
+### Meta Configuration
+
+Contains meta information about the pool.
+
+```json
+    "meta": {
+        "motd": "Welcome to CoiniumServ pool, enjoy your stay! - http://www.coiniumserv.com",
+        "txMessage": "http://www.coiniumserv.com/"
+     }
+```
+
+* **motd**: message of the day sent to connected miners.
+* **txMessage**: message to be included used within generation transactions.
