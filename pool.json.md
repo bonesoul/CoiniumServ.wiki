@@ -176,3 +176,61 @@ Contains the settings for ban manager that can ban miners that submits invalid s
 * **invalidPercent**: percentage of invalid shares to trigger a ban.
 * **checkThreshold**: number of shares required before a miner's shares are considered for a ban.purgeInterval: purge 
 * **interval** in seconds that bans are checked to see if they are expired.
+
+### Storage configuration
+
+Contains the settings for storage settings.
+
+```json
+"storage": {
+    "hybrid": {
+        "enabled": false,
+        "redis": {
+            "host": "127.0.0.1",
+            "port": 6379,
+            "password": "",
+            "databaseId": 0
+        },
+        "mysql": {
+            "host": "127.0.0.1",
+            "port": 3306,
+            "user": "username",
+            "password": "password",
+            "database": "db-name"
+        }
+    },
+    "mpos": {
+        "enabled": false,
+        "mysql": {
+            "host": "127.0.0.1",
+            "port": 3306,
+            "user": "username",
+            "password": "password",
+            "database": "db-name"
+        }
+    }
+}
+```
+
+##### Hybrid Storage layer
+
+Settings for hybrid storage layer that holds both redis and mysql connection information.
+
+```json
+    "hybrid": {
+        "enabled": false,
+        "redis": {
+            "host": "127.0.0.1",
+            "port": 6379,
+            "password": "",
+            "databaseId": 0
+        },
+        "mysql": {
+            "host": "127.0.0.1",
+            "port": 3306,
+            "user": "username",
+            "password": "password",
+            "database": "db-name"
+        }
+    }
+```
