@@ -62,3 +62,16 @@ Contains the address of the pool's central wallet.
 ```
 
 * **address**: rewarded coins for mined blocks will arrive this address.
+
+### Rewards configuration
+
+Contains the static rewards for found blocks like pool fees.
+
+```json
+    "rewards":  [
+        {"myxWybbhUkGzGF7yaf2QVNx3hh3HWTya5t": 1} 
+    ]
+```
+
+* **rewards**: list of addresses that gets a percentage from each mined block (ie, pool fee.)
+
