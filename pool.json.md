@@ -91,3 +91,31 @@ Contains the configuration for payment processor.
 * **enabled**: set this true to let CoiniumServ handle the payments, false if you would like some other software like mpos to handle them.
 * **interval**: interval in seconds that payment-processor will be running.
 * **minimum**:  minimum amount of coins before a miner is eligable for getting a payment.
+
+### Miner configuration
+
+Cointans miner specific settings.
+
+```json
+    "miner":  {
+        "validateUsername": true,
+        "timeout": 300
+    }
+```
+
+* **validateUsername**: set true to validate miner usernames as an addresses against the coin daemon.
+* **timeout**: timeout in seconds to disconnect miners that did not submit any shares for the period.
+
+### Job Manager configuration
+
+Contains settings for the job-manager.
+
+```json
+    "job":  {
+        "blockRefreshInterval": 1000,
+        "rebroadcastTimeout": 55        
+    }
+```
+
+* **blockRefresh**: timeout in miliseconds to poll coin daemon for a new block.
+* **rebroadcast**: if now new blocks are found in this many seconds, a new job will be created and broadcasted.
