@@ -1,0 +1,1 @@
+[daemons.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/daemons-example.json) contains configuration for extra daemon connections that can be used by auto-exchange module - which is still not in use.
