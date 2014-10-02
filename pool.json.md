@@ -241,3 +241,11 @@ Settings for hybrid storage layer that holds both redis and mysql connection inf
 * **port**: redis port.
 * **password**: set the password if your redis installation requires one.
 * **databaseId**: redis database instance id (optional)
+
+###### MySQL configuration
+
+* **host**: database host.
+* **port**: database port.
+* **username**: username for connecting the database.
+* **password**: password for connecting the database.
+* **database**: database name.
