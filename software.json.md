@@ -21,15 +21,15 @@ Contains an array of known miner software.
 }
 ```
 
-* name: name of the mining software.
-* version: version of the software (optional).
-* platforms: Supported platforms by the software.
-  * ati: ATI graphics card support.
-  * asic: ASIC support.
-  * cpu: CPU mining support.
-  * nvidia: NVidia graphics card support.
-* site: Official site of the software.
-* download: Download url per platforms
-  * windows: Windows download url (optional)
-  * linux: Linux download url (optional)
-  * macos: MacOS download url (optional)
+* **name**: name of the mining software.**
+* **version**: version of the software (optional).
+* **platforms**: Supported platforms by the software.
+  * **ati**: ATI graphics card support.
+  * **asic**: ASIC support.
+  * **cpu**: CPU mining support.
+  * **nvidia**: NVidia graphics card support.
+* **site**: Official site of the software.
+* **download**: Download url per platforms
+  * **windows**: Windows download url (optional)
+  * **linux**: Linux download url (optional)
+  * **macos**: MacOS download url (optional)
