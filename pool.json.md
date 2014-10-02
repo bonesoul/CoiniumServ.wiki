@@ -75,3 +75,19 @@ Contains the static rewards for found blocks like pool fees.
 
 * **rewards**: list of addresses that gets a percentage from each mined block (ie, pool fee.)
 
+### Payment Processor configuration
+
+Contains the configuration for payment processor.
+**Note**: DO NOT enable payment processor when using mpos-storage layer.
+
+```json
+    "payments": {
+        "enabled": true,
+        "interval": 60,
+        "minimum": 0.01
+    }
+```
+
+* **enabled**: set this true to let CoiniumServ handle the payments, false if you would like some other software like mpos to handle them.
+* **interval**: interval in seconds that payment-processor will be running.
+* **minimum**:  minimum amount of coins before a miner is eligable for getting a payment.
