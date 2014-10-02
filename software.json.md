@@ -1,0 +1,27 @@
+[software.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/software-example.json) contains configuration for miner software.
+
+### Miner software configuration
+
+Contains an array of known miner software.
+
+```json
+{
+    "miner": [
+        {
+            "name": "CGMiner",
+            "version": "3.7.2",
+            "platforms": [ "ati", "asic", "cpu" ],
+            "algorithms": [ "sha256", "scrypt" ],
+            "site": "https://bitcointalk.org/index.php?topic=28402.0",
+            "download": {
+                "windows": "http://ck.kolivas.org/apps/cgminer/",
+                "linux": "http://ck.kolivas.org/apps/cgminer/"
+            }
+        }
+}
+```
+
+* name: name of the mining software.
+* version: version of the software (optional).
+* platforms: Supported platforms by the software.
+  * ati: ATI graphics card support
