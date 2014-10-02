@@ -2,6 +2,7 @@
 * [Getting Started](/CoiniumServ/CoiniumServ/wiki/Getting-Started)
 * [Configuration](/CoiniumServ/CoiniumServ/wiki/Configuration)
   * [config.json](/CoiniumServ/CoiniumServ/wiki/config.json)
+  * [daemons.json](/CoiniumServ/CoiniumServ/wiki/daemons.json)
   * [coin.json](/CoiniumServ/CoiniumServ/wiki/coin.json)
   * [pool.json](/CoiniumServ/CoiniumServ/wiki/pool.json)
   * [default.json](/CoiniumServ/CoiniumServ/wiki/default.json)
