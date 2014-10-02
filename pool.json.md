@@ -1,5 +1,7 @@
 [**pool.json**](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/pool.json) contains the configuration for the pools. You have to first copy pool.jsonand start editing it.
 
+Note that, you can also use a file named [default.json](https://github.com/CoiniumServ/CoiniumServ/wiki/default.json) for putting in common configuration options. When a pool.json configuration is loaded, it'll be merged with default.json.
+
 ```json
 "enabled": true
 ```
