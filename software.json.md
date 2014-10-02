@@ -24,4 +24,7 @@ Contains an array of known miner software.
 * name: name of the mining software.
 * version: version of the software (optional).
 * platforms: Supported platforms by the software.
-  * ati: ATI graphics card support
+  * ati: ATI graphics card support.
+  * asic: ASIC support.
+  * cpu: CPU mining support.
+  * nvidia: NVvidia graphics card support.
