@@ -156,3 +156,23 @@ Contains the settings for stratum server.
 * **targetTime**: try to get a single share per this many seconds from miner.
 * **retargetTime**: retarget a miners difficulty ever this many seconds.
 * **variancePercent**: allow difficulty for a miner to vary this percent without retargeting.
+
+### Ban configuration
+
+Contains the settings for ban manager that can ban miners that submits invalid shares to reduce system / network load.
+
+```json
+    "banning": {
+        "enabled": true,
+        "duration": 600,
+        "invalidPercent": 50,
+        "checkThreshold": 100,
+        "purgeInterval": 300
+    }
+```
+
+* **enabled**: set this true to enable banning support.
+* **duration**: duration of ban when a miner gets flagged for so.
+* **invalidPercent**: percentage of invalid shares to trigger a ban.
+* **checkThreshold**: number of shares required before a miner's shares are considered for a ban.purgeInterval: purge 
+* **interval** in seconds that bans are checked to see if they are expired.
