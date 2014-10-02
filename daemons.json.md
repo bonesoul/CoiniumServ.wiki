@@ -4,6 +4,8 @@ Basically you can add extra payment daemons so that auto-exchange module can pay
 
 ### Daemons Configuration
 
+Contains extra daemon connections as an array.
+
 ```json
     "daemons": [
         {
