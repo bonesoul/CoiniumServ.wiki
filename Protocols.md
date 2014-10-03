@@ -23,6 +23,11 @@ Pool servers and miner softwares support different mining-protocols. You can fin
 * [block headers](http://thedestitutedeveloper.blogspot.com.tr/2014/03/stratum-mining-block-headers-worked.html)
 * [mining algorithm](https://litecointalk.org/index.php?topic=13775.0)
 * [Is it possible for miners to know mining-address?](http://bitcoin.stackexchange.com/a/20547/8899)
+##### discussions
+* https://bitcointalk.org/index.php?topic=108533.0
+* https://bitcointalk.org/index.php?topic=557866.0
+* https://bitcointalk.org/index.php?topic=557991.0
+* https://bitcointalk.org/index.php?topic=55842.0
 
 ## XPT
 * No official docs.
