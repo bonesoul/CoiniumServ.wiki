@@ -51,6 +51,7 @@ Settings for embedded web-server and front-end
         "bind": "",
         "port": 80,
         "template": "default",
+        "feed": "",
         "backend": {
             "metrics": {
                 "enabled": false
@@ -63,6 +64,7 @@ Settings for embedded web-server and front-end
 * **bind**: Interface that embedded web-server will bind. Leave this empty to let it bind on all available interfaces.
 * **port**: Port that embedded web-server listen for http connections.
 * **template**: Name of the template that will be used. It should exist in bin/Release/web.
+* **feed**: Url of the RSS feed that will be used for announcements.
 
 #### Backend settings
 
