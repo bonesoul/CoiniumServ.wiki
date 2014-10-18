@@ -1,6 +1,6 @@
 You can read below the development model we use within the process;
 
-![](http://nvie.com/img/2009/12/Screen-shot-2009-12-24-at-11.32.03.png)
+![](http://nvie.com/img/git-model@2x.png)
 
 The model is based on http://nvie.com/posts/a-successful-git-branching-model/
 
