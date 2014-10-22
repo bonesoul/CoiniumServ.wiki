@@ -13,6 +13,8 @@
 * [How to ask questions and report bugs?](/CoiniumServ/CoiniumServ/wiki/How-to-ask-questions-and-report-bugs%3F)
 
 #### Misc
+* [Pools](/CoiniumServ/CoiniumServ/wiki/Pools)
+* [Coins](/CoiniumServ/CoiniumServ/wiki/Coins)
 * [Master Plan](/CoiniumServ/CoiniumServ/wiki/Master-Plan)
 
 #### Developers
