@@ -1,6 +1,6 @@
 # Requirements
 
-* [mono](http://www.mono-project.com/) __3.2.x+__
+* [mono](http://www.mono-project.com/) __3.10.x+__
 * git
 
 ### Mono
