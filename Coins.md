@@ -1,4 +1,4 @@
-Here is a list of coins that are known to work as of v0.2.3;
+Here is a list of coins that are known to be working;
 
 **SHA256**
 * Acoin
