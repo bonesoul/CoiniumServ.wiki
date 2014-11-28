@@ -342,6 +342,13 @@ If your configuration files are all okay, the CoiniumServ should be running and 
 
 ![](http://i.imgur.com/HvaPVrZ.png)
 
+##### Running in background
+If you want to run CoiniumServ as service on Linux, which means it will be run in background and even you close terminal, use <code>mono-service</code> (from package <code>mono-4.0-service</code>) command:
+
+```shell
+mono-service CoiniumServ.exe
+```
+
 ##### Troubleshooting
 
 In case of any problems & errors, first make sure that your json configuration files are [valid](http://jsonlint.com/). If you still can't fix the problem, you can get support by methods listed [here](https://github.com/CoiniumServ/CoiniumServ#support).
