@@ -18,6 +18,7 @@ Contains an array of known miner software.
                 "linux": "http://ck.kolivas.org/apps/cgminer/"
             }
         }
+    ]
 }
 ```
 
