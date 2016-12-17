@@ -69,3 +69,52 @@ You should then reboot your system to get changes applied.
 * http://www.lognormal.com/blog/2012/09/27/linux-tcpip-tuning/
 * http://askubuntu.com/a/162230/110504
 * http://stackoverflow.com/questions/410616/increasing-the-maximum-number-of-tcp-ip-connections-in-linux
+
+### How to monitor CoiniumServ process
+
+For Linux, you can use supervisor to monitor CoiniumServ.
+
+Installation
+
+Using your distro's packaging tools install supervisor. For ubuntu you could use the following command to install it;
+
+```
+sudo apt-get install supervisor 
+```
+
+Configuration
+
+Given that CoiniumServ exist in /home/user/CoiniumServ/bin/Release, we have to create a new config file; /etc/supervisor/conf.d/coiniumserv.conf
+
+```
+[program:coiniumserv]
+command=/home/user/CoiniumServ/bin/Release/CoiniumServ.exe
+autostart=true
+autorestart=true
+```
+
+Running supervisord
+
+Run supervisor controller;
+ 
+```
+supervisorctl
+```
+
+Make it reload the new configuration files;
+ 
+```
+reread
+```
+ 
+Let it to run CoiniumServ process;
+ 
+```
+update
+```
+
+You can check the status of the process with;
+
+```
+status
+```
