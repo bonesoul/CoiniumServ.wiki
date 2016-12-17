@@ -1,12 +1,10 @@
 # Support & Issues
 
-Do not create issue reports over our project page if you can't get it working. Please only use [issues](https://github.com/CoiniumServ/CoiniumServ/issues) page for actual bugs & feature requests.
-
-If you can't get it working, try support methods [here](https://github.com/CoiniumServ/CoiniumServ#support) and remember that we also provide [paid support & consulting services](https://github.com/CoiniumServ/CoiniumServ#consulting).
+Do not create issue reports over our project page if you can't get it working. Please only use [issues](https://github.com/bonesoul/CoiniumServ/issues) page for actual bugs & feature requests.
 
 # Introduction
 
-This guide will help you get through configuring CoiniumServ server and getting it working. If you have still not installed it on your system, start by reading our [getting started](https://github.com/CoiniumServ/CoiniumServ/wiki/Getting-Started) guide. This guide assumes you already completed the steps related to getting the project & compiling.
+This guide will help you get through configuring CoiniumServ server and getting it working. If you have still not installed it on your system, start by reading our [getting started](https://github.com/bonesoul/CoiniumServ/wiki/Getting-Started) guide. This guide assumes you already completed the steps related to getting the project & compiling.
 
 # Configuration files
 
@@ -28,7 +26,7 @@ Your config files will exist in one of the following locations based on the mode
 
 ## Global configuration
 
-[Global configuration file](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/config-example.json) hosts common settings (stack, website and logging). First we have copy config-example.json as config.json
+[Global configuration file](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/config-example.json) hosts common settings (stack, website and logging). First we have copy config-example.json as config.json
 
 ```shell
 cd /home/user/CoiniumServ/bin/Debug/config
@@ -51,8 +49,8 @@ As CoiniumServ can host multiple pools together, you have to also create per-poo
 
 By default, you'll see the following per-pool example files;
 
-* [default-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/default-example.json)
-* [example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json)
+* [default-example.json](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/default-example.json)
+* [example.json](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json)
 
 ![](http://i.imgur.com/LrFCHHM.png)
 
@@ -60,18 +58,18 @@ As CoiniumServ uses a very flexible configuration sub-system you have two differ
 
 ### Advanced per-pool configuration
 
-You can use [advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json) as a starting point and configure every specific bits;
+You can use [advanced-example.json](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json) as a starting point and configure every specific bits;
 
 ```shell
 cd /home/user/CoiniumServ/bin/Debug/config/pools
 cp advanced-example.json your-pool.json
 ```
 
-[advanced-example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json) hosts every available configuration option and you can fine them based on your needs. Yet again per-pool configuration files also host their own documentation for all sections & parameters and it's pretty self explanatory. 
+[advanced-example.json](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/advanced-example.json) hosts every available configuration option and you can fine them based on your needs. Yet again per-pool configuration files also host their own documentation for all sections & parameters and it's pretty self explanatory. 
 
 ### Default per-pool configuration
 
-While loading per-pool configuration files, CoiniumServ will merge them with the [default.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/default-example.json) if it does exist, basically allowing you to put your common settings and then only change the required parameters in your per-pool configuration files.
+While loading per-pool configuration files, CoiniumServ will merge them with the [default.json](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/default-example.json) if it does exist, basically allowing you to put your common settings and then only change the required parameters in your per-pool configuration files.
 
 #### Configure common settings in default.json
 
@@ -86,7 +84,7 @@ cp default-example.json default.json
 
 #### Create per-pool configuration files
 
-Once we have default.json in-place, we can create per-pool configuration files based on [example.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json).
+Once we have default.json in-place, we can create per-pool configuration files based on [example.json](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/example.json).
 
 ```shell
 cd /home/user/CoiniumServ/bin/Debug/config/pools
@@ -185,7 +183,7 @@ Make sure a corresponding coin.json file exist in;
 cd /home/user/CoiniumServ/bin/Debug/config/coins
 ```
 
-Here is the example [litecoin.json](https://github.com/CoiniumServ/CoiniumServ/blob/develop/src/CoiniumServ/config/coins/litecoin.json) file;
+Here is the example [litecoin.json](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/coins/litecoin.json) file;
 
 ```javascript
 {
@@ -256,7 +254,7 @@ In the following example, myxWybbhUkGzGF7yaf2QVNx3hh3HWTya5t address will reciev
     ],
 ```
 
-You can also setup a tiny percentage here to donate the CoiniumServ project automatically. For instructions check [here](https://github.com/CoiniumServ/CoiniumServ/wiki/Donation). 
+You can also setup a tiny percentage here to donate the CoiniumServ project automatically. For instructions check [here](https://github.com/bonesoul/CoiniumServ/wiki/Donation). 
 
 ###### Payment processor section
 
@@ -350,8 +348,8 @@ mono-service CoiniumServ.exe
 
 ##### Troubleshooting
 
-In case of any problems & errors, first make sure that your json configuration files are [valid](http://jsonlint.com/). If you still can't fix the problem, you can get support by methods listed [here](https://github.com/CoiniumServ/CoiniumServ#support).
+In case of any problems & errors, first make sure that your json configuration files are [valid](http://jsonlint.com/). If you still can't fix the problem, you can get support by methods listed [here](https://github.com/bonesoul/CoiniumServ#support).
 
 ##### Donation
 
-You are more then welcome to help the project by [donating](https://github.com/CoiniumServ/CoiniumServ/wiki/Donation). 
+You are more then welcome to help the project by [donating](https://github.com/bonesoul/CoiniumServ/wiki/Donation). 
