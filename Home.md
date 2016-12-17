@@ -8,7 +8,6 @@
   * [default.json](/CoiniumServ/CoiniumServ/wiki/default.json)
   * [software.json](/CoiniumServ/CoiniumServ/wiki/software.json)
 * [FAQ](/CoiniumServ/CoiniumServ/wiki/FAQ)
-* [Tutorials](/CoiniumServ/CoiniumServ/wiki/Tutorials)
 * [Donation](/CoiniumServ/CoiniumServ/wiki/Donation)
 * [How to ask questions and report bugs?](/CoiniumServ/CoiniumServ/wiki/How-to-ask-questions-and-report-bugs%3F)
 
