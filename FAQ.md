@@ -65,7 +65,7 @@ sudo echo "net.ipv4.ip_local_port_range = 20000 65535" >> /etc/sysctl.conf && ec
 You should then reboot your system to get changes applied.
 
 **more**
-h* ttp://ubuntuforums.org/showthread.php?t=1961208
+* http://ubuntuforums.org/showthread.php?t=1961208
 * http://www.lognormal.com/blog/2012/09/27/linux-tcpip-tuning/
 * http://askubuntu.com/a/162230/110504
 * http://stackoverflow.com/questions/410616/increasing-the-maximum-number-of-tcp-ip-connections-in-linux
