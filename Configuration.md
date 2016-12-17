@@ -26,7 +26,7 @@ Your config files will exist in one of the following locations based on the mode
 
 ## Global configuration
 
-[Global configuration file](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/config-example.json) hosts common settings (stack, website and logging). First we have copy config-example.json as config.json
+[Global configuration file](https://github.com/bonesoul/CoiniumServ/blob/develop/src/CoiniumServ/config/pools/default-example.json) hosts common settings (stack, website and logging). First we have copy config-example.json as config.json
 
 ```shell
 cd /home/user/CoiniumServ/bin/Debug/config
