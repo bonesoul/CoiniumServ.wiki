@@ -1,7 +1,7 @@
 ### Requirements
 
 - [git](http://msysgit.github.io/)
-- [Visual Studio 2013](http://www.visualstudio.com/)
+- [Visual Studio 2013 Community Edition](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs)
 
 ### Getting the sources
 
