@@ -8,9 +8,9 @@ CoiniumServ is an platform-agnostic software which can either run over [mono](ht
 
 Once you do have either mono/.net installed, you can then run CoiniumServ. You have basically two options; compiling from source or using a binary distribution.
 
-## Binary Distribution
+## Binary Distribution - No Longer Valid
 
-Our binary distributions can work on any platform including Windows, Linux and MacOS. You can purchase a binary distribution over [here](http://www.coiniumserv.com/shop/releases/coiniumserv/) to support the project.
+Our binary distributions can work on any platform including Windows, Linux and MacOS. You can purchase a binary distribution over [here - no longer valid] to support the project.
 
 ![](http://i.imgur.com/MDYxtOO.png)
 
