@@ -1,8 +1,8 @@
 ### Requirements
 
 - [git](http://msysgit.github.io/)
-- [Visual Studio 2013 Community Edition](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs)
-- [.NET Framework 4.0 or higher](https://www.microsoft.com/net/)
+- [Visual Studio 2017 Community Edition](https://www.visualstudio.com/vs/community/)
+- [.NET Framework 4.5 or higher](https://www.microsoft.com/net/)
 
 ### Getting the sources
 
