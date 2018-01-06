@@ -14,8 +14,6 @@ Once you have mono installed, you can download the sources using git;
 ```bash
 git clone https://github.com/CoiniumServ/CoiniumServ.git
 cd CoiniumServ
-git submodule init
-git submodule update
 ```
 
 ### Building
@@ -23,6 +21,5 @@ git submodule update
 Then you can compile the sources using;
 
 ```bash
-cd build/release
-./build.sh
+xbuild CoiniumServ.sln /p:Configuration="Release"
 ```
