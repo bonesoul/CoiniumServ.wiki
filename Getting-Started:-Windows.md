@@ -11,13 +11,11 @@ You can download the sources using git;
 ```bash
 git clone https://github.com/CoiniumServ/CoiniumServ.git
 cd CoiniumServ
-git submodule init
-git submodule update
 ```
 
 ### Building
 
-Once you got the sources, you can compile on Windows using Visual Studio. First navigate to sources folder and open the CoiniumServ.sln in build\ folder.
+Once you got the sources, you can compile on Windows using Visual Studio. First navigate to sources folder and open the CoiniumServ.sln file.
 
 ![](http://i.imgur.com/yjtgmTW.png)
 
